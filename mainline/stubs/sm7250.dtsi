@@ -1,0 +1,222 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Offline DTC validation stub for upstream arch/arm64/boot/dts/qcom/sm7250.dtsi.
+ * Register bases match compiled out/vendor/merged-kunlun-20251-v2-mtp-overlay.dtb.
+ * Do NOT use at runtime; replace with upstream Linux sm7250.dtsi when building
+ * a mainline kernel.
+ */
+
+/ {
+	#address-cells = <2>;
+	#size-cells = <2>;
+
+	soc: soc@0 {
+		compatible = "simple-bus";
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges = <0 0 0 0 0 0xffffffff>;
+
+		qupv3_id_0: geniqup@8c0000 {
+			compatible = "qcom,geni-se-qup";
+			reg = <0 0x008c0000 0 0x6000>;
+			#address-cells = <2>;
+			#size-cells = <2>;
+			ranges;
+			status = "disabled";
+
+			i2c0: i2c@880000 {
+				compatible = "qcom,geni-i2c";
+				reg = <0 0x00880000 0 0x4000>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+			};
+
+			i2c1: i2c@884000 {
+				compatible = "qcom,geni-i2c";
+				reg = <0 0x00884000 0 0x4000>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+			};
+
+			uart2: serial@888000 {
+				compatible = "qcom,geni-debug-uart";
+				reg = <0 0x00888000 0 0x4000>;
+				status = "disabled";
+			};
+
+			uart5: serial@894000 {
+				compatible = "qcom,geni-uart";
+				reg = <0 0x00894000 0 0x4000>;
+				status = "disabled";
+			};
+		};
+
+		qupv3_id_1: geniqup@9c0000 {
+			compatible = "qcom,geni-se-qup";
+			reg = <0 0x009c0000 0 0x6000>;
+			#address-cells = <2>;
+			#size-cells = <2>;
+			ranges;
+			status = "disabled";
+
+			i2c7: i2c@984000 {
+				compatible = "qcom,geni-i2c";
+				reg = <0 0x00984000 0 0x4000>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+			};
+
+			i2c9: i2c@98c000 {
+				compatible = "qcom,geni-i2c";
+				reg = <0 0x0098c000 0 0x4000>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+			};
+
+			i2c11: i2c@994000 {
+				compatible = "qcom,geni-i2c";
+				reg = <0 0x00994000 0 0x4000>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+			};
+		};
+
+		ufs_mem_hc: ufshc@1d84000 {
+			compatible = "qcom,sm7250-ufshc", "qcom,ufshc", "jedec,ufs-2.0";
+			reg = <0 0x01d84000 0 0x3000>;
+			status = "disabled";
+		};
+
+		remoteproc_adsp: remoteproc@3000000 {
+			compatible = "qcom,sm7250-adsp-pas";
+			reg = <0 0x03000000 0 0x100>;
+			status = "disabled";
+		};
+
+		rxmacro: codec@3200000 {
+			compatible = "qcom,sm7250-lpass-rx-macro", "qcom,lpass-rx-macro";
+			reg = <0 0x03200000 0 0x1000>;
+			status = "disabled";
+		};
+
+		txmacro: codec@3220000 {
+			compatible = "qcom,sm7250-lpass-tx-macro", "qcom,lpass-tx-macro";
+			reg = <0 0x03220000 0 0x1000>;
+			status = "disabled";
+		};
+
+		gpu: gpu@3d00000 {
+			compatible = "qcom,adreno-620.0", "qcom,adreno";
+			reg = <0 0x03d00000 0 0x40000>;
+			status = "disabled";
+
+			zap-shader {
+			};
+		};
+
+		remoteproc_mpss: remoteproc@4080000 {
+			compatible = "qcom,sm7250-mpss-pas";
+			reg = <0 0x04080000 0 0x100>;
+			status = "disabled";
+		};
+
+		remoteproc_cdsp: remoteproc@8300000 {
+			compatible = "qcom,sm7250-cdsp-pas";
+			reg = <0 0x08300000 0 0x100000>;
+			status = "disabled";
+		};
+
+		usb_1: usb@a6f8800 {
+			compatible = "qcom,sm7250-dwc3", "qcom,dwc3";
+			reg = <0 0x0a6f8800 0 0x400>;
+			#address-cells = <2>;
+			#size-cells = <2>;
+			ranges;
+			status = "disabled";
+
+			usb_1_dwc3: usb@a600000 {
+				compatible = "snps,dwc3";
+				reg = <0 0x0a600000 0 0xcd00>;
+			};
+		};
+
+		venus: video-codec@aa00000 {
+			compatible = "qcom,sm7250-venus";
+			reg = <0 0x0aa00000 0 0x200000>;
+			status = "disabled";
+		};
+
+		cci0: cci@ac4a000 {
+			compatible = "qcom,msm8996-cci";
+			reg = <0 0x0ac4a000 0 0x1000>;
+			status = "disabled";
+		};
+
+		cci1: cci@ac4b000 {
+			compatible = "qcom,msm8996-cci";
+			reg = <0 0x0ac4b000 0 0x1000>;
+			status = "disabled";
+		};
+
+		mdss: display-subsystem@ae00000 {
+			compatible = "qcom,sm7250-mdss";
+			reg = <0 0x0ae00000 0 0x1000>;
+			#address-cells = <2>;
+			#size-cells = <2>;
+			ranges;
+			status = "disabled";
+
+			mdss_dsi0: dsi@ae94000 {
+				compatible = "qcom,mdss-dsi-ctrl";
+				reg = <0 0x0ae94000 0 0x400>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "disabled";
+
+				ports {
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					port@1 {
+						reg = <1>;
+						mdss_dsi0_out: endpoint {
+						};
+					};
+				};
+			};
+		};
+
+		spmi_bus: spmi@c440000 {
+			compatible = "qcom,spmi-pmic-arb";
+			reg = <0 0x0c440000 0 0x1100>;
+			#address-cells = <2>;
+			#size-cells = <0>;
+		};
+
+		tlmm: pinctrl@f000000 {
+			compatible = "qcom,sm7250-tlmm";
+			reg = <0 0x0f000000 0 0x1000000>;
+			#address-cells = <0>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+		};
+
+		apps_rsc: rsc@18200000 {
+			compatible = "qcom,rpmh-rsc";
+			reg = <0 0x18200000 0 0x10000>;
+		};
+
+		wifi: wifi@18800000 {
+			compatible = "qcom,wcn3990-wifi";
+			reg = <0 0x18800000 0 0x800000>;
+			status = "disabled";
+		};
+	};
+};

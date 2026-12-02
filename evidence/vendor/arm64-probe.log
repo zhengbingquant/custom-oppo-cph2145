@@ -1,0 +1,534 @@
+make: Entering directory '/home/builder/cph2145/kernel/msm-4.19'
+make[1]: Entering directory '/home/builder/cph2145/kbuild'
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_FG_IO_OPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SPECIALOPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PERFORMANCE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_STORAGE_TOOL to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFS_DRIVER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFS_SHOW_LATENCY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFSPLUS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PADL_STATISTICS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EMMC_SDCARD_OPTIMIZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EMMC_DRIVER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_HEALTHINFO to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TASK_CPUSTATS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_HANS_FREEZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SCHED_ASSIST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IOMONITOR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TP_BSPFWUPDATE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_LOWMEM_DBG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_QCOM_PMICWD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CHG_BASIC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_NWPOWER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_BDF to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CONNFCSOFT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AGINGTEST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SENSOR_SMEM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SSR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TP_BASIC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EDTASK_IMPROVE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_SLA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_ROUTERBOOST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IPV6_OPTIMIZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DATA_EVAL to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DHCP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PHOENIX to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PHOENIX_REBOOT_SPEED to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_KMSG_WB to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SHUTDOWN_SPEED to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_OLC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DUMPDEVICE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SAUPWK to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MEMORY_ISOLATE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MULTI_KSWAPD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_MTUDETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_XTOWNER_INPUT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SELINUX_CONTROL_LOG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PXLW_IRIS5 to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MULTI_FREEAREA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_VIRTUAL_RESERVE_MEMORY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_GPU_MINIDUMP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PROCESS_RECLAIM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_ZRAM_OPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AUDIO_FTM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SPEAKER_MUTE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MM_FEEDBACK to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MI2S_SLAVE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_KTV to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_QCOM_WATCHDOG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MEMLEAK_DETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EXFAT_SUPPORT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SDCARDFS_SUPPORT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CAMERA_OIS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_COMPATIBILITY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_STABILITY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_DEBUG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_ARCH_INJECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_ARCH_EXTENDS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AUDIODETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make VENDOR_EDIT to be a macro here
+OplusKernelEnvConfig.mk:142: make COLOROS_EDIT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWERINFO_STANDBY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWERINFO_RPMH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CAMERA_COMMON to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_ADSP_RECOVERY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SMARTPA_PM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IMPEDANCE_MATCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MODEM_MINIDUMP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_THEIA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWER_CPUFREQ to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MIDAS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_OPLUSWFD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_DUALSTA_AP_BLACKLIST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_DCS_SWITCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TPD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_APP_MONITOR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_RT_INFO to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MIC_VA_MIC_CLK_SWITCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SENSOR to be a macro here
+  GEN     ./Makefile
+  Using /home/builder/cph2145/kernel/msm-4.19 as source for kernel
+  CC      scripts/mod/empty.o
+  CC      scripts/mod/devicetable-offsets.s
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTLD  scripts/mod/modpost
+  CC      kernel/bounds.s
+  CC      arch/arm64/kernel/asm-offsets.s
+  CALL    /home/builder/cph2145/kernel/msm-4.19/scripts/checksyscalls.sh
+  CC      arch/arm64/kernel/vdso/vgettimeofday.o
+  LD      arch/arm64/kernel/vdso/vdso.so.dbg
+  VDSOSYM include/generated/vdso-offsets.h
+  CHK     include/generated/compile.h
+  CC      init/main.o
+  CC      init/do_mounts.o
+  HOSTCC  usr/gen_init_cpio
+  UPD     include/generated/compile.h
+  CC      init/do_mounts_rd.o
+  GEN     usr/initramfs_data.cpio
+  AS      usr/initramfs_data.o
+  AR      usr/built-in.a
+  CC      arch/arm64/kernel/probes/kprobes.o
+  CC      arch/arm64/kernel/rootguard/oplus_root_check.o
+  CC      arch/arm64/kernel/probes/decode-insn.o
+  CC      init/do_mounts_initrd.o
+  AS      arch/arm64/kernel/probes/kprobes_trampoline.o
+  CC      arch/arm64/kernel/probes/simulate-insn.o
+  CC      init/do_mounts_dm.o
+  CC      arch/arm64/kernel/rootguard/oplus_exec_block.o
+  CC      arch/arm64/kernel/probes/uprobes.o
+  CC      arch/arm64/kernel/rootguard/oplus_mount_block.o
+  CC      init/noinitramfs.o
+  AR      arch/arm64/kernel/probes/built-in.a
+  OBJCOPY arch/arm64/kernel/vdso/vdso.so
+  AS      arch/arm64/kernel/vdso/vdso.o
+  AR      arch/arm64/kernel/vdso/built-in.a
+  CC      arch/arm64/kernel/debug-monitors.o
+  CC      arch/arm64/kernel/rootguard/oplus_guard_general.o
+  CC      init/initramfs.o
+  CC      arch/arm64/kernel/rootguard/oplus_hook_syscall.o
+  CC      init/calibrate.o
+  AS      arch/arm64/kernel/entry.o
+  CC      arch/arm64/kernel/irq.o
+  CC      init/init_task.o
+  AR      arch/arm64/kernel/rootguard/built-in.a
+  CC      arch/arm64/kernel/fpsimd.o
+  AS      arch/arm64/kernel/entry-fpsimd.o
+  CC      arch/arm64/kernel/process.o
+  CC      arch/arm64/kernel/ptrace.o
+  CC      init/version.o
+  AR      init/built-in.a
+  CC      arch/arm64/mm/dma-mapping.o
+  CC      arch/arm64/kernel/setup.o
+  CC      arch/arm64/kernel/signal.o
+  CC      arch/arm64/kernel/sys.o
+  CC      arch/arm64/kernel/stacktrace.o
+  CC      arch/arm64/mm/extable.o
+  CC      arch/arm64/mm/fault.o
+  CC      arch/arm64/kernel/time.o
+  CC      arch/arm64/net/bpf_jit_comp.o
+  CC      arch/arm64/kernel/traps.o
+  CC      arch/arm64/kernel/io.o
+  CC      arch/arm64/mm/init.o
+  CC      arch/arm64/kernel/vdso.o
+  AR      arch/arm64/net/built-in.a
+  CC      arch/arm64/crypto/sha1-ce-glue.o
+  AS      arch/arm64/crypto/sha1-ce-core.o
+  CC      arch/arm64/crypto/sha2-ce-glue.o
+  AS      arch/arm64/kernel/hyp-stub.o
+  AS      arch/arm64/mm/cache.o
+  CC      arch/arm64/kernel/psci.o
+  CC      arch/arm64/mm/copypage.o
+  AS      arch/arm64/crypto/sha2-ce-core.o
+  CC      arch/arm64/kernel/cpu_ops.o
+  CC      arch/arm64/kernel/insn.o
+  CC      arch/arm64/crypto/ghash-ce-glue.o
+  CC      arch/arm64/mm/flush.o
+  CC      arch/arm64/kernel/return_address.o
+  CC      arch/arm64/kernel/cpuinfo.o
+  AS      arch/arm64/crypto/ghash-ce-core.o
+  CC      arch/arm64/mm/ioremap.o
+  AS      arch/arm64/crypto/aes-ce-core.o
+  CC      arch/arm64/crypto/aes-ce-glue.o
+  CC      arch/arm64/kernel/cpu_errata.o
+  CC      arch/arm64/kernel/cpufeature.o
+  CC      arch/arm64/crypto/aes-ce-ccm-glue.o
+  CC      arch/arm64/mm/mmap.o
+  CC      arch/arm64/kernel/alternative.o
+  CC      arch/arm64/mm/pgd.o
+  AS      arch/arm64/crypto/aes-ce-ccm-core.o
+  CC      arch/arm64/crypto/aes-glue-ce.o
+  CC      arch/arm64/kernel/cacheinfo.o
+  CC      arch/arm64/kernel/smp.o
+  CC      arch/arm64/mm/mmu.o
+  CC      arch/arm64/kernel/smp_spin_table.o
+  AS      arch/arm64/crypto/aes-ce.o
+  CC      arch/arm64/kernel/topology.o
+  CC      arch/arm64/crypto/aes-glue-neon.o
+  AS      arch/arm64/crypto/aes-neon.o
+  AS      arch/arm64/kernel/smccc-call.o
+  CC      arch/arm64/crypto/sha256-glue.o
+  CC      arch/arm64/kernel/syscall.o
+  CC      arch/arm64/mm/context.o
+  SHIPPED arch/arm64/crypto/sha256-core.S
+  AS      arch/arm64/crypto/aes-cipher-core.o
+  CC      arch/arm64/crypto/aes-cipher-glue.o
+  CC      arch/arm64/kernel/sys32.o
+  AS      arch/arm64/mm/proc.o
+  CC      arch/arm64/mm/pageattr.o
+  AS      arch/arm64/crypto/sha256-core.o
+  CC      arch/arm64/kernel/signal32.o
+  AR      arch/arm64/crypto/built-in.a
+  CC      kernel/bpf/core.o
+  CC      arch/arm64/kernel/sys_compat.o
+  AR      arch/arm64/mm/built-in.a
+Generating X.509 key generation config
+  CC      certs/system_keyring.o
+  AS      arch/arm64/kernel/sigreturn32.o
+  AS      arch/arm64/kernel/kuser32.o
+  EXTRACT_CERTS   
+###
+### Now generating an X.509 key pair to be used for signing modules.
+###
+### If this takes a long time, you might wish to run rngd in the
+### background to keep the supply of entropy topped up.  It
+### needs to be run as root, and uses a hardware random
+### number generator if one is available.
+###
+.......+.+..+...+....+..................+......+......+.....+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*.....+............+..+...+...+.+.....+...............++++++++++++++++++++++++++++++++++++++++++++++++++++++  CC      arch/arm64/kernel/arm64ksyms.o
++++++++++++*.+..+.+........+..........+..+.............+......+...+...................................+..................+.............+...........+.+...+......+..............+.......+..+......+.  CC      arch/arm64/kernel/module.o
+......+...............+..+.......+..................+...+..................+......+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*..+..+...+.+..................+..+...+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*.+..+...............+.............+..................+.....................+........+.+..+.......+...+..+..........+.....+......+...................+........+.......+..+....+.........+..+....+..+.......+...............+...+..+............+....+.................+....+........+...+...+.+...+......+.....+......+.+.....+............+.............+..+......+.+..............+.+.........+..............+..................+.............+...  CC      arch/arm64/kernel/module-plts.o
+...........+...+...+.+...++++++++++++++++++++++++++++++++++++++++++++++++++++++  CC      arch/arm64/kernel/perf_regs.o
++++++++++++
+-----
+  CC      kernel/bpf/syscall.o
+###
+### Key pair generated.
+###
+  EXTRACT_CERTS   certs/signing_key.pem
+  AS      certs/system_certificates.o
+  AR      certs/built-in.a
+  CC      mm/damon/core.o
+  CC      mm/healthinfo/memory_monitor.o
+  CC      arch/arm64/kernel/perf_callchain.o
+  AR      mm/healthinfo/built-in.a
+  CC      mm/damon/ops-common.o
+  CC      arch/arm64/kernel/perf_event.o
+  CC      mm/multi_kswapd/multi_kswapd.o
+  CC      mm/damon/paddr.o
+  AR      mm/multi_kswapd/built-in.a
+  CC      mm/damon/reclaim.o
+  CC      mm/filemap.o
+  CC      arch/arm64/kernel/perf_trace_counters.o
+  AR      mm/damon/built-in.a
+  CC      arch/arm64/kernel/perf_trace_user.o
+  CC      kernel/bpf/verifier.o
+/home/builder/cph2145/kernel/msm-4.19/arch/arm64/kernel/perf_trace_counters.c:146:11: warning: variable 'rc' set but not used [-Wunused-but-set-variable]
+        int cpu, rc;
+                 ^
+  CC      arch/arm64/kernel/hw_breakpoint.o
+1 warning generated.
+  AS      arch/arm64/kernel/sleep.o
+  CC      arch/arm64/kernel/suspend.o
+  CC      arch/arm64/kernel/cpuidle.o
+  CC      arch/arm64/kernel/pci.o
+  CC      arch/arm64/kernel/armv8_deprecated.o
+  CC      mm/mempool.o
+  CC      arch/arm64/kernel/kaslr.o
+  CC      arch/arm64/kernel/ssbd.o
+  AS      arch/arm64/kernel/head.o
+  LDS     arch/arm64/kernel/vmlinux.lds
+  CC      mm/oom_kill.o
+  CC      kernel/bpf/inode.o
+  CC      kernel/bpf/helpers.o
+  AR      arch/arm64/kernel/built-in.a
+  CC      fs/configfs/inode.o
+  CC      fs/configfs/file.o
+  CC      kernel/bpf/tnum.o
+  CC      kernel/cgroup/cgroup.o
+  CC      kernel/bpf/hashtab.o
+  CC      fs/configfs/dir.o
+  CC      mm/fadvise.o
+  CC      fs/configfs/symlink.o
+  CC      mm/maccess.o
+  CC      kernel/bpf/arraymap.o
+  CC      fs/configfs/mount.o
+  CC      mm/page_alloc.o
+  CC      fs/configfs/item.o
+  CC      kernel/bpf/percpu_freelist.o
+  CC      kernel/bpf/bpf_lru_list.o
+  AR      fs/configfs/built-in.a
+  CC      fs/crypto/crypto.o
+  CC      kernel/bpf/lpm_trie.o
+  CC      kernel/cgroup/rstat.o
+  CC      fs/crypto/fname.o
+  CC      kernel/cgroup/namespace.o
+  CC      kernel/bpf/map_in_map.o
+  CC      fs/crypto/hkdf.o
+  CC      kernel/bpf/local_storage.o
+  CC      kernel/cgroup/cgroup-v1.o
+  CC      fs/crypto/hooks.o
+  CC      kernel/bpf/disasm.o
+  CC      mm/page-writeback.o
+  CC      kernel/bpf/btf.o
+  CC      fs/crypto/keyring.o
+  CC      kernel/cgroup/freezer.o
+  CC      kernel/cgroup/legacy_freezer.o
+  CC      fs/crypto/keysetup.o
+  CC      kernel/cgroup/cpuset.o
+  CC      kernel/bpf/devmap.o
+/home/builder/cph2145/kernel/msm-4.19/kernel/cgroup/cpuset.c:1833:17: warning: variable 'cs' set but not used [-Wunused-but-set-variable]
+        struct cpuset *cs;
+                       ^
+  CC      fs/crypto/keysetup_v1.o
+  CC      mm/readahead.o
+  CC      kernel/bpf/cpumap.o
+1 warning generated.
+  CC      fs/crypto/policy.o
+  AR      kernel/cgroup/built-in.a
+  CC      kernel/bpf/offload.o
+  CC      mm/swap.o
+  CC      kernel/bpf/stackmap.o
+  CC      fs/crypto/bio.o
+  CC      fs/crypto/inline_crypt.o
+  CC      kernel/bpf/cgroup.o
+  CC      kernel/bpf/reuseport_array.o
+  CC      mm/truncate.o
+  AR      fs/crypto/built-in.a
+  CC      fs/devpts/inode.o
+  CC      mm/vmscan.o
+  CC      mm/shmem.o
+  AR      kernel/bpf/built-in.a
+  CC      kernel/dma/mapping.o
+  AR      fs/devpts/built-in.a
+  CC      fs/ecryptfs/dentry.o
+/home/builder/cph2145/kernel/msm-4.19/mm/vmscan.c:5728:17: warning: variable 'node_lru_pages' set but not used [-Wunused-but-set-variable]
+                unsigned long node_lru_pages = 0;
+                              ^
+/home/builder/cph2145/kernel/msm-4.19/mm/vmscan.c:6356:6: warning: variable 'nid' set but not used [-Wunused-but-set-variable]
+        int nid;
+            ^
+  CC      fs/ecryptfs/file.o
+  CC      kernel/dma/contiguous.o
+  CC      kernel/dma/coherent.o
+  CC      fs/ecryptfs/inode.o
+  CC      fs/ecryptfs/main.o
+2 warnings generated.
+  CC      kernel/dma/removed.o
+  CC      fs/ecryptfs/super.o
+  CC      mm/util.o
+  CC      fs/ecryptfs/mmap.o
+  CC      fs/ecryptfs/read_write.o
+  CC      kernel/dma/direct.o
+  CC      fs/ecryptfs/crypto.o
+  CC      mm/mmzone.o
+  CC      fs/ecryptfs/keystore.o
+  CC      kernel/dma/swiotlb.o
+  CC      mm/vmstat.o
+  CC      mm/backing-dev.o
+  CC      fs/ecryptfs/kthread.o
+  AR      kernel/dma/built-in.a
+  CC      kernel/events/core.o
+  CC      kernel/events/ring_buffer.o
+  CC      fs/ecryptfs/debug.o
+  CC      mm/mm_init.o
+  CC      fs/ecryptfs/messaging.o
+  CC      kernel/events/callchain.o
+  CC      mm/mmu_context.o
+  CC      fs/ecryptfs/miscdev.o
+  CC      mm/percpu.o
+  CC      mm/slab_common.o
+  AR      fs/ecryptfs/built-in.a
+  CC      fs/erofs/super.o
+  CC      fs/erofs/inode.o
+  CC      mm/compaction.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      kernel/events/uprobes.o
+  CC      fs/erofs/data.o
+  CC      fs/erofs/namei.o
+  CC      fs/erofs/dir.o
+  CC      fs/erofs/utils.o
+  CC      fs/erofs/xattr.o
+  AR      kernel/events/built-in.a
+  CC      kernel/irq/irqdesc.o
+  CC      mm/vmacache.o
+  CC      fs/erofs/decompressor.o
+  CC      kernel/irq/handle.o
+  CC      fs/erofs/zmap.o
+  CC      mm/interval_tree.o
+  CC      fs/erofs/zdata.o
+  CC      kernel/irq/manage.o
+  CC      fs/erofs/lz4.o
+  CC      mm/list_lru.o
+/home/builder/cph2145/kernel/msm-4.19/fs/erofs/zdata.c:1415:7: warning: variable 'sync' set but not used [-Wunused-but-set-variable]
+        bool sync = should_decompress_synchronously(sbi, nr_pages);
+             ^
+  CC      fs/erofs/lz4armv8/lz4accel.o
+  AS      fs/erofs/lz4armv8/lz4armv8.o
+  CC      mm/workingset.o
+  CC      kernel/irq/spurious.o
+1 warning generated.
+  AR      fs/erofs/built-in.a
+  CC      fs/exfat/exfat_core.o
+  CC      fs/exfat/exfat_super.o
+/home/builder/cph2145/kernel/msm-4.19/mm/workingset.c:200:15: warning: variable 'nid' set but not used [-Wunused-but-set-variable]
+        int memcgid, nid;
+                     ^
+  CC      kernel/irq/resend.o
+1 warning generated.
+  CC      mm/debug.o
+  CC      kernel/irq/chip.o
+  CC      mm/gup.o
+  CC      mm/highmem.o
+  CC      kernel/irq/dummychip.o
+  CC      fs/exfat/exfat_api.o
+  CC      mm/memory.o
+  CC      kernel/irq/devres.o
+  CC      mm/mincore.o
+/home/builder/cph2145/kernel/msm-4.19/mm/memory.c:4616:14: warning: variable 'p4dval' set but not used [-Wunused-but-set-variable]
+        p4d_t *p4d, p4dval;
+                    ^
+  CC      kernel/irq/autoprobe.o
+  CC      fs/exfat/exfat_blkdev.o
+  CC      mm/mlock.o
+  CC      kernel/irq/irqdomain.o
+  CC      fs/exfat/exfat_cache.o
+  CC      fs/exfat/exfat_data.o
+1 warning generated.
+  CC      mm/mmap.o
+  CC      kernel/irq/proc.o
+  CC      kernel/irq/cpuhotplug.o
+  CC      fs/exfat/exfat_bitmap.o
+  CC      fs/exfat/exfat_nls.o
+  CC      kernel/irq/pm.o
+/home/builder/cph2145/kernel/msm-4.19/mm/mmap.c:2369:16: warning: variable 'new_start' set but not used [-Wunused-but-set-variable]
+        unsigned long new_start;
+                      ^
+  CC      kernel/irq/msi.o
+  CC      fs/exfat/exfat_oal.o
+  CC      fs/exfat/exfat_upcase.o
+  CC      kernel/irq/affinity.o
+1 warning generated.
+  CC      mm/mprotect.o
+  AR      fs/exfat/built-in.a
+  AR      fs/exofs/built-in.a
+  CC      fs/exportfs/expfs.o
+  CC      mm/mremap.o
+  AR      kernel/irq/built-in.a
+  CC      kernel/keventupload/oplus_kevent_upload.o
+  AR      fs/exportfs/built-in.a
+  CC      fs/ext4/balloc.o
+  CC      mm/msync.o
+  CC      mm/page_vma_mapped.o
+  AR      kernel/keventupload/built-in.a
+  AR      kernel/livepatch/built-in.a
+  CC      kernel/locking/mutex.o
+  CC      mm/pagewalk.o
+  CC      mm/pgtable-generic.o
+  CC      mm/rmap.o
+  CC      fs/ext4/bitmap.o
+  CC      kernel/locking/semaphore.o
+  CC      mm/vmalloc.o
+/home/builder/cph2145/kernel/msm-4.19/mm/rmap.c:1086:17: warning: variable 'cstart' set but not used [-Wunused-but-set-variable]
+                unsigned long cstart;
+                              ^
+  CC      fs/ext4/block_validity.o
+  CC      kernel/locking/rwsem.o
+1 warning generated.
+  CC      mm/process_vm_access.o
+  CC      fs/ext4/dir.o
+  CC      kernel/locking/percpu-rwsem.o
+  CC      mm/showmem.o
+  CC      kernel/power/qos.o
+  CC      kernel/locking/spinlock.o
+  CC      mm/vmpressure.o
+  CC      fs/ext4/ext4_jbd2.o
+  CC      kernel/locking/osq_lock.o
+  CC      mm/init-mm.o
+  CC      kernel/locking/qspinlock.o
+  CC      mm/nobootmem.o
+  CC      kernel/locking/rtmutex.o
+  CC      fs/ext4/extents.o
+  CC      kernel/power/main.o
+  CC      kernel/locking/rwsem-xadd.o
+  CC      mm/madvise.o
+  CC      kernel/power/process.o
+  CC      kernel/locking/qrwlock.o
+  CC      mm/memblock.o
+  AR      kernel/locking/built-in.a
+  CC      kernel/printk/printk.o
+  CC      kernel/power/suspend.o
+  CC      fs/ext4/extents_status.o
+  CC      mm/page_io.o
+  CC      kernel/power/wakelock.o
+  CC      kernel/printk/printk_safe.o
+  CC      mm/swap_state.o
+  AR      kernel/printk/built-in.a
+  CC      kernel/rcu/update.o
+  CC      kernel/power/poweroff.o
+  CC      kernel/power/energy_model.o
+  CC      fs/ext4/file.o
+  CC      mm/swapfile.o
+  CC      kernel/power/wakeup_reason.o
+  CC      kernel/rcu/sync.o
+  CC      fs/ext4/fsmap.o
+  CC      kernel/rcu/srcutree.o
+  AR      kernel/power/built-in.a
+  CC      kernel/sched/core.o
+  CC      kernel/rcu/tree.o
+  CC      fs/ext4/fsync.o
+In file included from /home/builder/cph2145/kernel/msm-4.19/kernel/rcu/tree.c:4186:
+/home/builder/cph2145/kernel/msm-4.19/kernel/rcu/tree_exp.h:654:19: warning: variable 'rdp' set but not used [-Wunused-but-set-variable]
+        struct rcu_data *rdp;
+                         ^
+In file included from /home/builder/cph2145/kernel/msm-4.19/kernel/rcu/tree.c:4187:
+/home/builder/cph2145/kernel/msm-4.19/kernel/rcu/tree_plugin.h:712:22: warning: variable 't' set but not used [-Wunused-but-set-variable]
+        struct task_struct *t;
+                            ^
+  CC      mm/swap_slots.o
+  CC      fs/ext4/hash.o
+  CC      mm/swap_ratio.o
+  CC      fs/ext4/ialloc.o
+2 warnings generated.
+  CC      mm/dmapool.o
+  CC      kernel/rcu/rcu_segcblist.o
+  AR      kernel/rcu/built-in.a
+  CC      kernel/sched_assist/sched_assist_common.o
+  CC      mm/sparse.o
+  CC      fs/ext4/indirect.o
+  CC      mm/sparse-vmemmap.o
+  CC      mm/slub.o
+  CC      kernel/sched_assist/sched_assist_mutex.o
+  CC      kernel/sched_assist/sched_assist_rwsem.o
+  CC      fs/ext4/inline.o
+  CC      kernel/sched_assist/sched_assist_futex.o
+  CC      kernel/sched/loadavg.o
+  CC      kernel/sched_assist/sched_assist_workqueue.o
+  AR      kernel/sched_assist/built-in.a
+  CC      fs/ext4/inode.o
+                          

@@ -1,0 +1,172 @@
+make: Entering directory '/home/builder/cph2145/kernel/msm-4.19'
+make[1]: Entering directory '/home/builder/cph2145/kbuild'
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_FG_IO_OPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SPECIALOPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PERFORMANCE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_STORAGE_TOOL to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFS_DRIVER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFS_SHOW_LATENCY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_UFSPLUS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PADL_STATISTICS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EMMC_SDCARD_OPTIMIZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EMMC_DRIVER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_HEALTHINFO to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TASK_CPUSTATS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_HANS_FREEZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SCHED_ASSIST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IOMONITOR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TP_BSPFWUPDATE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_LOWMEM_DBG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_QCOM_PMICWD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CHG_BASIC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_NWPOWER to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_BDF to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CONNFCSOFT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AGINGTEST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SENSOR_SMEM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SSR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TP_BASIC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EDTASK_IMPROVE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_SLA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_ROUTERBOOST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IPV6_OPTIMIZE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DATA_EVAL to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DHCP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PHOENIX to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PHOENIX_REBOOT_SPEED to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_KMSG_WB to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SHUTDOWN_SPEED to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_OLC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DUMPDEVICE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SAUPWK to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MEMORY_ISOLATE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MULTI_KSWAPD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_MTUDETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_XTOWNER_INPUT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SELINUX_CONTROL_LOG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PXLW_IRIS5 to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MULTI_FREEAREA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_VIRTUAL_RESERVE_MEMORY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_GPU_MINIDUMP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_PROCESS_RECLAIM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_ZRAM_OPT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AUDIO_FTM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SPEAKER_MUTE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MM_FEEDBACK to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MI2S_SLAVE to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_KTV to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_QCOM_WATCHDOG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MEMLEAK_DETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_EXFAT_SUPPORT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SDCARDFS_SUPPORT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CAMERA_OIS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_COMPATIBILITY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_STABILITY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_BUG_DEBUG to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_ARCH_INJECT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_ARCH_EXTENDS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_AUDIODETECT to be a macro here
+OplusKernelEnvConfig.mk:142: make VENDOR_EDIT to be a macro here
+OplusKernelEnvConfig.mk:142: make COLOROS_EDIT to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_DC to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWERINFO_STANDBY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWERINFO_RPMH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_CAMERA_COMMON to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_ADSP_RECOVERY to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SMARTPA_PM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IMPEDANCE_MATCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MODEM_MINIDUMP to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_THEIA to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_POWER_CPUFREQ to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MIDAS to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_OPLUSWFD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_DUALSTA_AP_BLACKLIST to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_WIFI_DCS_SWITCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_IM to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_TPD to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_APP_MONITOR to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_RT_INFO to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_MIC_VA_MIC_CLK_SWITCH to be a macro here
+OplusKernelEnvConfig.mk:142: make OPLUS_FEATURE_SENSOR to be a macro here
+  GEN     ./Makefile
+scripts/kconfig/conf  --olddefconfig Kconfig
+mm/damon/Kconfig:2:warning: ignoring unsupported character ''
+mm/damon/Kconfig:3:warning: ignoring unsupported character ''
+mm/damon/Kconfig:4:warning: ignoring unsupported character ''
+mm/damon/Kconfig:5:warning: ignoring unsupported character ''
+mm/damon/Kconfig:6:warning: ignoring unsupported character ''
+mm/damon/Kconfig:7:warning: ignoring unsupported character ''
+mm/damon/Kconfig:8:warning: ignoring unsupported character ''
+mm/damon/Kconfig:9:warning: ignoring unsupported character ''
+mm/damon/Kconfig:10:warning: ignoring unsupported character ''
+mm/damon/Kconfig:11:warning: ignoring unsupported character ''
+mm/damon/Kconfig:12:warning: ignoring unsupported character ''
+mm/damon/Kconfig:13:warning: ignoring unsupported character ''
+mm/damon/Kconfig:14:warning: ignoring unsupported character ''
+mm/damon/Kconfig:15:warning: ignoring unsupported character ''
+mm/damon/Kconfig:16:warning: ignoring unsupported character ''
+mm/damon/Kconfig:17:warning: ignoring unsupported character ''
+mm/damon/Kconfig:18:warning: ignoring unsupported character ''
+mm/damon/Kconfig:19:warning: ignoring unsupported character ''
+mm/damon/Kconfig:20:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:1:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:2:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:3:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:4:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:6:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:7:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:8:warning: ignoring unsupported character ''
+drivers/misc/aw8697_haptic/Kconfig:9:warning: ignoring unsupported character ''
+drivers/power/oplus/Kconfig:24:warning: ignoring type redefinition of 'OPLUS_RTC_DET_SUPPORT' from 'tristate' to 'bool'
+drivers/power/oplus/Kconfig:30:warning: ignoring type redefinition of 'OPLUS_CHECK_CHARGERID_VOLT' from 'tristate' to 'bool'
+drivers/power/oplus/Kconfig:36:warning: ignoring type redefinition of 'OPLUS_SHIP_MODE_SUPPORT' from 'tristate' to 'bool'
+drivers/power/oplus/v1/Kconfig:1:warning: ignoring type redefinition of 'OPLUS_SHORT_C_BATT_CHECK' from 'tristate' to 'bool'
+drivers/power/oplus/v1/Kconfig:11:warning: ignoring type redefinition of 'OPLUS_SHORT_IC_CHECK' from 'tristate' to 'bool'
+drivers/power/oplus/v1/Kconfig:16:warning: ignoring type redefinition of 'OPLUS_SHORT_HW_CHECK' from 'tristate' to 'bool'
+drivers/soc/oplus/system/oplus_saupwk/Kconfig:4:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/oplus_saupwk/Kconfig:5:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/oplus_saupwk/Kconfig:6:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/oplus_saupwk/Kconfig:7:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:3:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:4:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:5:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:6:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:8:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:9:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:10:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:11:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:12:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:14:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:15:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:16:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:17:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:18:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:20:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:21:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:22:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:23:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:24:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:26:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:27:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:28:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:29:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:30:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:32:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:33:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:34:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:35:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:36:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:38:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:39:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:40:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:41:warning: ignoring unsupported character ''
+drivers/soc/oplus/system/cmdline_parser/Kconfig:42:warning: ignoring unsupported character ''
+fs/proc/cpu_jankinfo/Kconfig:1:warning: ignoring unsupported character ''
+fs/proc/cpu_jankinfo/Kconfig:2:warning: ignoring unsupported character ''
+fs/proc/cpu_jankinfo/Kconfig:3:warning: ignoring unsupported character ''
+fs/proc/cpu_jankinfo/Kconfig:4:warning: ignoring unsupported character ''
+#
+# configuration written to .config
+#
+make[1]: Leaving directory '/home/builder/cph2145/kbuild'
+make: Leaving directory '/home/builder/cph2145/kernel/msm-4.19'

@@ -1,0 +1,193 @@
+OPPO CPH2145 | Vendor source and build results | 25 November 2026
+
+Release match
+OPPO identifies CPH2145_13.1.0.631(EX01) in the commit messages of both
+find_x3_lite_5g 13.1 source releases. The running handset reports that
+literal build ID. Its internal release is CPH2145_11.F.84_2840_202510121339.
+The kernel Makefile reports 4.19.157. The source family, config test and
+board selectors all corroborate that this is the appropriate release pair.
+No authenticated copy of the shipping kernel or DTBO image was available
+for a byte comparison. Source release correspondence alone cannot certify
+that a locally built image matches the one accepted by the bootloader.
+
+Kernel e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a
+https://github.com/oppo-source/android_kernel_oppo_sm7250/commit/e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a
+Modules and device trees cf4c98fa7c41f4a4a472781c11543006fc63c87c
+https://github.com/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/commit/cf4c98fa7c41f4a4a472781c11543006fc63c87c
+Git commit metadata, including Qualcomm component tags, is in evidence/.
+The archives, source URLs and SHA-256 pins are in cache/ and sources.lock.
+
+Board compilation and offline checks
+  Two Lito bases and all four kunlun-20251 overlays compiled with Debian
+  dtc 1.6.1. OPPO libfdt and Debian fdtoverlay both successfully applied
+  each overlay to the corresponding base. The binary outputs and merged
+  trees are in out/vendor/. The six compiler warning logs are in
+  evidence/vendor/. Examples include address/size-cell warnings in overlay
+  fragments. scripts/inspect-board.py parses the compiled merged DTBs into
+  evidence/vendor/board-inventory.txt, recording the primary display panel
+  (Samsung AMS643YE01 1080x2400 @ 60/90Hz), console UART (0x888000), UFS,
+  USB, PMICs (PM8150/PM7250B/PM8150L/PMK8002), active I2C peripherals,
+  reserved-memory layout and the structural charging-bus move between
+  kunlun-20251_t0-v2 (PCB 0..22, DA9313/MP2650 on i2c@994000) and
+  kunlun-20251-v2 (PCB 22..54, DA9313/MP2650 on i2c@884000). Successful
+  application establishes symbol and fixup resolution. Hardware operation,
+  exact binary equality and firmware acceptance have not been tested.
+
+  Overlay family             PCB range cells    SoC ID / revision cell
+  kunlun-20251               22, 54             400 / 0x10000
+  kunlun-20251-v2            22, 54             400 / 0x20000
+  kunlun-20251_t0             0, 22             400 / 0x10000
+  kunlun-20251_t0-v2          0, 22             400 / 0x20000
+  Each also lists SoC ID 440 with the corresponding revision.
+
+  Leading candidate: kunlun-20251-v2-mtp-overlay.dtbo on lito-v2.dtb.
+  Project 20251 and SoC ID 400 revision 2.0 agree directly. Boot-reported
+  hw_version 40 falls within the 22-to-54 selector IF the OEM compares it
+  on the same scale as pcb_range. The live PCB field was access-controlled.
+  DTB index 19 and DTBO index 28 are specific to the shipped image tables.
+  Inspect entry 28 in an authenticated matching image before identifying
+  this candidate as the selected stock overlay.
+
+Stock configuration and compiler
+  Stock config SHA-256
+  35bbc985ea0395be38f55adb002f5627ad8dccc22199be635ede4478b81b5efb
+  Among the 871 explicit entries in vendor/lito-perf_defconfig, 847 equal
+  the running config and 24 differ or are absent. The running config has
+  5,239 explicit entries. The comparison is in evidence/defconfig-comparison.txt.
+  Starting Kbuild from the extracted full config and running olddefconfig
+  gave exactly one symbol difference in scripts/diffconfig:
+    CLANG_VERSION 100007 -> 140006
+  This is strong evidence of configuration compatibility. It also explains
+  why the generic perf defconfig is a poor substitute for the saved config.
+
+  The stock kernel identifies Clang 10.0.7 for Android NDK and GNU ld
+  2.27.0.20170315 build bd24d23f. The AOSP Android 11 arm64 binutils
+  archive in sources.lock reports the matching full linker version when run.
+  An Android 10 linker with the same numeric version reported 44492f8e.
+  The exact vendor Clang binary, its provider hash and product build manifest
+  remain unverified. Use Qualcomm's compiler distribution channel or OPPO's
+  source-release contact for the archived package and exact invocation.
+  https://www.qualcomm.com/developer/software/snapdragon-llvm-compiler
+  https://github.com/oppo-source
+
+  The source layout matters. Extract the kernel under kernel/msm-4.19
+  and merge the companion archive at the Android tree root on a Linux
+  filesystem. This resolves the kernel's relative links into vendor/oplus
+  and vendor/qcom. The companion kernel subtree supplies camera, display
+  and video techpacks. The audio-kernel sources sit under vendor/qcom/
+  opensource/. Preserve oplus_native_features.mk, which the release
+  describes as generated from the Android product's Soong configuration.
+  The companion kernelscripts/build.config symlink refers to device/qcom/
+  build.config, whose target is absent from this assembled release.
+
+Actual Kbuild and DLKM build results
+  Kbuild configured successfully with Debian Clang 14.0.6 and the matching
+  GNU linker (binutils-2.27-bd24d23f). An unmodified plain Image build
+  stopped assembling the vDSO helper vgettimeofday.o because GNU as 2.27
+  rejected DWARF-5 debug assembly emitted by Clang 14; that unmodified log
+  is retained in evidence/vendor/image-build.log.
+
+  With four minimal, documented host-toolchain adaptations in
+  scripts/vendor-build.sh, scripts/vendor-image.sh, scripts/vendor-dlkm.sh
+  and scripts/vendor-compat.py, the full vendor ARM64 kernel Image, all six
+  in-tree loadable modules and all 36 companion out-of-tree DLKM drivers
+  now compile and link cleanly with strict fatal modpost (zero section
+  mismatches and zero unresolved DLKM symbols):
+    1. Export the Soong-generated feature variables from
+       kernel/msm-4.19/oplus_native_features.mk into the Kbuild environment,
+       replicating device/qcom/kernelscripts/buildkernel.sh (which sources
+       oplus_native_features.sh generated by kernel_definitions.mk) so
+       sub-Makefiles under drivers/scsi/ufs/, net/ and mm/ include the
+       OPLUS_FEATURE_* units referenced by core code.
+    2. Pass KCFLAGS=-gdwarf-4 so Clang 14 emits DWARF-4 assembly accepted
+       by GNU as 2.27 (plus -Wno-error=unused-but-set-variable,
+       -Wno-error=vla-extension and -Wno-error=strict-prototypes for
+       vendor DLKM Kbuilds that enforce -Werror on Clang 14's newer
+       warning set).
+    3. Apply minimal compatibility edits via scripts/vendor-compat.py:
+       - strict-prototype fixes in oplus_display_panel.c and uboot_log.c
+         (with CFLAGS_oplus_battery_msm7250_R.o=-Wno-error=strict-prototypes
+         leaving the original charger driver source untouched);
+       - proper __init section annotations on update_manifest and
+         update_telephony_manifest in oplus_project.c and removal of
+         __init from of_bootloader_log_platform_data in bootloader_log.c,
+         eliminating all five modpost section mismatches without setting
+         CONFIG_SECTION_MISMATCH_WARN_ONLY;
+       - upstream-style GNU Make 4.3 deferral of size_append in
+         scripts/Makefile.lib (preventing bare `export` inside Qualcomm's
+         audio-kernel Kbuilds from invoking $(shell ...) per header file).
+    4. Chain Module.symvers across Lito's audio-kernel and OPLUS audio
+       codec DLKMs (building soc before ipc/dsp for snd_event_dlkm, and
+       OPLUS codecs including sia81xx before asoc/machine_dlkm) so every
+       cross-module symbol resolves with full modversions CRCs.
+
+  scripts/check-vendor-image.py verified out/vendor/Image (42,657,808 bytes,
+  SHA-256 24589e2cd52efe9b65d317af653322109c2d5a714ddb549f906a08b934df092e):
+  valid ARM64 Linux Image header, banner "Linux version 4.19.157-perf
+  (local@offline) (Debian clang version 14.0.6, GNU ld
+  (binutils-2.27-bd24d23f) 2.27.0.20170315) #5 SMP PREEMPT Sun Oct 12
+  13:07:42 CST 2025", CONFIG_MODULE_SIG_FORCE=y, zero section mismatches
+  (evidence/vendor/section-mismatches.txt), and embedded IKCFG matching
+  all 5,239 stock symbols except CONFIG_CLANG_VERSION (100007 -> 140006).
+  See evidence/vendor/image-check.txt and evidence/vendor/development-image.log.
+
+  All six in-tree loadable modules compiled cleanly into out/vendor/modules/
+  (rdbg.ko, mpq-adapter.ko, mpq-dmx-hw-plugin.ko, last_boot_reason.ko,
+  llcc_perfmon.ko and lcd.ko; see evidence/vendor/modules-check.txt).
+  All 36 companion out-of-tree Lito DLKMs compiled cleanly into
+  out/vendor/dlkm/ (see evidence/vendor/dlkm-check.txt and
+  evidence/vendor/dlkm-build.log):
+    - data-kernel (2): rmnet_perf.ko, rmnet_shs.ko
+    - audio-kernel Lito stack (29): apr_dlkm, q6_dlkm, q6_pdr_dlkm,
+      q6_notifier_dlkm, adsp_loader_dlkm, usf_dlkm, native_dlkm,
+      pinctrl_lpi_dlkm, snd_event_dlkm, swr_dlkm, swr_ctrl_dlkm,
+      wcd_core_dlkm, wcd9xxx_dlkm, mbhc_dlkm, hdmi_dlkm, stub_dlkm,
+      wsa881x_dlkm, wsa883x_dlkm, bolero_cdc_dlkm, rx_macro_dlkm,
+      tx_macro_dlkm, va_macro_dlkm, wsa_macro_dlkm, wcd938x_dlkm,
+      wcd938x_slave_dlkm, wcd937x_dlkm, wcd937x_slave_dlkm,
+      platform_dlkm and machine_dlkm (stock audio_machine_lito.ko)
+    - OPLUS audio codecs & driver (4): tfa98xx-v6_dlkm.ko, ak4376_dlkm.ko,
+      sia81xx_dlkm.ko and audio_extend_dlkm.ko
+    - WLAN qcacld-3.0 (1): qca_cld3_wlan.ko
+  All 42 modules (6 in-tree + 36 companion DLKMs) verified as ELF64 AArch64
+  with vermagic "4.19.157-perf SMP preempt mod_unload modversions aarch64"
+  and zero unresolved symbols. Representative relocatable objects remain in
+  out/vendor/kernel-objects/ and evidence/vendor/object-check.txt.
+
+  scripts/bootimg.py deterministically packages and round-trip verifies
+  unsigned offline development boot images matching SM7250 AOSP formats:
+    - out/vendor/cph2145-dev-boot.img (AOSP boot header v2, page size 4096,
+      gzipped out/vendor/Image, Portable Linux 0.3 out/initramfs.cpio.gz,
+      appended out/vendor/lito-v2.dtb, verified SHA-1 header ID)
+    - out/vendor/cph2145-dev-dtbo.img (dt_table_header v0 containing all 4
+      compiled kunlun-20251*.dtbo overlays with msm-id, dtsi_no and
+      pcb_range populated in table entries)
+  See evidence/vendor/bootimg-check.txt. scripts/bootimg.py also exposes
+  `inspect-boot` and `inspect-dtbo [--entry N]` to audit any future
+  authentic stock boot.img or dtbo.img (including shipping DTBO entry 28).
+  These compiled binaries and dev images are offline development milestones
+  only, not an OEM-signed or handset-verified boot image.
+
+Remaining requirements for stock reproduction
+  Obtain the exact Clang 10.0.7 toolchain, product build environment,
+  release-suffix and packaging recipe, signing and module ABI information,
+  and an authenticated comparison image. The archive build generated
+  release 4.19.157-perf; stock reports 4.19.157-perf+. Check build
+  timestamp, build user/host, source-tree state, configuration and
+  generated symbol CRCs as relevant before comparing binaries.
+  CONFIG_MODULE_SIG_FORCE and SHA-512 signing are enabled. A local module
+  build uses a local Kbuild key and has no OEM release signing authority.
+  Listing stock module names succeeded; Android denied the attempt to copy
+  audio_machine_lito.ko, so a stock module ABI comparison remains open.
+  Module signing, OTA signing and AVB signing serve separate purposes.
+
+Recommended next step
+  Continue userspace and mainline hardware-description work on the laptop
+  using the expanded QEMU ARM64 guest (sysdiag, persistent /state, isolated
+  --net), the compiled board inventory (evidence/vendor/board-inventory.txt)
+  and mainline/sm7250-oppo-cph2145.dts (docs/mainline-bringup.txt). Track
+  published artifacts by both firmware identifiers and verify any candidate
+  offline with scripts/check-ota.py (see recovery-and-eligibility.txt).
+  Once an authentic stock package is available, inspect its signed metadata,
+  boot header, kernel release, DTB/DTBO tables (confirming DTBO index 28),
+  vbmeta chain and module ABI offline.

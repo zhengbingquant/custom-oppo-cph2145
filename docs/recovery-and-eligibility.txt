@@ -1,0 +1,134 @@
+CPH2145 on ColorOS 13.1 | Malaysia firmware | 25 November 2026
+
+Decision
+  Independent recheck (25 November 2026): public records across both retail
+  names (OPPO Reno5 5G and OPPO Find X3 Lite 5G, model CPH2145, export
+  channel CPH2145export / software region MY_all) still do not establish an
+  official bootloader unlock for ColorOS 13.1 or a public, authentic
+  OPPO-signed full-image restore kit for CPH2145_13.1.0.631(EX01) /
+  CPH2145_11.F.84_2840_202510121339. No phone access, security bypass or
+  support contact was used for this recheck.
+
+  Bootloader unlock eligibility remains blocked for global/export CPH2145:
+  OPPO's historical Deep Testing program targeted select domestic China
+  ROMs and does not issue signed unlock tokens for international CPH2145
+  units on ColorOS 13.1. Toggling OEM Unlocking in Developer Options alone
+  does not enable fastboot flashing unlock on locked global firmware.
+  Unofficial or paid EDL/9008 bypasses are explicitly out of scope because
+  they bypass vendor security verification, risk hard-bricking or breaking
+  trusted-enclave/OTA state, and do not provide an authorized recovery path.
+  The historical Deep Testing announcement link continues to return an
+  application shell to a plain HTTP client, and the official Chinese
+  Reno5 5G ColorOS 13-to-12 downgrade thread requires a working phone and
+  does not establish bootloader eligibility or unbrick recovery.
+  https://www.oppo.cn/thread-397164526-1
+  https://www.oppo.cn/thread-399822402-1
+
+  Third-party firmware catalogues (including HalabTech's .630 export entry
+  and older Android 11 A.14/C.41 archives) still list no verified,
+  OPPO-signed .631(EX01) / F.84 MY restore package, rollback matrix or
+  authorized signer proof for this unit. No third-party archive was
+  downloaded or installed.
+  https://support.halabtech.com/index.php?a=downloads&b=folder&id=116534
+
+  For a future classic Android whole-file signed OTA ZIP, run:
+    python scripts/check-ota.py path/to/candidate.zip
+  This checks the ZIP footer, detached CMS signature and the pinned stock
+  certificate. Temporary disk space approximately equal to the ZIP size is
+  needed. It reads signed OTA identity metadata if present. Service bundles
+  with a different format need the corresponding verification process.
+  The fixture tests accepted a correctly signed local test ZIP and rejected
+  a changed payload, a different signer and an unsigned ZIP. No authentic
+  .631 candidate was available for this test. A positive signer match
+  cannot establish full-image coverage or recoverability after a boot failure.
+  https://android.googlesource.com/platform/bootable/recovery/+/refs/heads/android13-release/otautil/verifier.cpp
+
+The handset is locked and user unlock permission is off. No public OPPO
+bootloader-unlock enrollment or policy explicitly covering this model, sales
+region and release was located. Ordinary Android exposes the oem_lock service,
+but its diagnostic dump returned no eligibility decision. A missing support
+property cannot establish a permanent prohibition. The OEM toggle alone cannot
+commit the bootloader or OPPO's regional service to accepting custom images.
+https://source.android.com/docs/core/architecture/bootloader/locking_unlocking
+
+Identify this release
+Model CPH2145; product CPH2145T2; OP4F1BL1; project 20251. The booted
+software reports ro.vendor.oplus.regionmark=MY and my_region.type=MY_all.
+This identifies the software region. The retail purchase country was not
+independently verified. User-facing build CPH2145_13.1.0.631(EX01); internal
+OTA version CPH2145_11.F.84_2840_202510121339. The Find X3 Lite label in
+the source repository also leads to this build. The Reno5-labelled PEGM00
+CN01 release belongs to a different target.
+
+Recovery evidence by failure mode
+  Android running: OPPO Malaysia offers Settings software update and its
+  ColorOS PC Assistant. The published PC workflow installs a helper on the
+  running handset, checks for an offered version and updates it. No Assistant
+  was installed or run. It does not document a same-build reinstall.
+  https://support.oppo.com/my/software-update/
+  https://www.oppo.com/en/rom/
+
+  Android unavailable, stock recovery working: OPPO documents stock recovery
+  troubleshooting, including restarting and data formatting. Its support
+  article says Android 12 and later omit local-storage installation in
+  recovery. Formatting erases user data and does not replace a broken boot
+  image. Recovery was not entered or tested on this phone.
+  https://support.oppo.com/th/answer/?aid=neu111
+
+  Boot or recovery damaged: OPPO directs unresolved boot failures to service.
+  I found no official public full-image URL, signed MY rescue kit, rollback
+  matrix or end-user unbrick procedure covering this build. OPPO publishes
+  authorized support and service contacts (OPPO Malaysia hotline
+  1-800-88-9910; https://support.oppo.com/my/) as well as Asia-Pacific
+  Multi-Region Warranty Service (Reno series) and International Warranty
+  Service (Find series) frameworks covering both Malaysia and Singapore for
+  authorized service centers (subject to model eligibility, proof of
+  purchase or out-of-warranty repair terms). A service-center listing or
+  regional policy overview alone cannot confirm current CPH2145 tooling,
+  parts or ability to reinstall the exact .631(EX01) build rather than a
+  newer signed service release. Request both answers explicitly.
+  https://support.oppo.com/en/answer/?aid=neu10940
+  https://support.oppo.com/my/self-service/
+  https://support.oppo.com/my/service-center/
+
+Offline reference for a candidate obtained later
+  evidence/stock-ota-public-certificates.zip came from the stock system's
+  /system/etc/security/otacerts.zip over authorized read-only ADB. The
+  SHA-256 fingerprint of the one DER certificate (local_OTA.x509.pem) is
+  28e58616f0baef859f43fa81fc29780e221e8e7237ea96dc778790d86988abc6.
+  The live ro.boot.vbmeta.digest was
+  f0a0ab20e14b5b7ecd7eaa470bca93dbb54ff3fcfd23d9e663cf3d4f513a6b76.
+  These anchors serve different purposes. The former helps verify an OTA
+  signature; the latter can be compared with the AVB digest calculated
+  across the matching stock vbmeta chain. Neither is a firmware backup.
+
+  For an OPPO-issued candidate, preserve the original URL or service
+  reference, size, SHA-256 and release metadata. Identify the package
+  format and verify the actual signed content and applicable trust chain.
+  A lookalike certificate inside a ZIP or a mirror's checksum is
+  insufficient. For Android OTA packages check update preconditions,
+  target build, product and region, and whether the payload is full or
+  incremental. For a service image request the vendor's validation method,
+  permitted software versions and supported mode of restoration. Confirm
+  which partitions are covered, the required starting state and how an
+  authorized operator would restore this SKU with Android unavailable.
+  Source tarballs, stock kernel configs and partial updates do not supply
+  that recovery path.
+  https://source.android.com/docs/core/ota/sign_builds
+  https://source.android.com/docs/security/features/verifiedboot/avb
+
+Draft for OPPO Malaysia technical support (unsent)
+  I have an OPPO Reno5 5G CPH2145 running CPH2145_13.1.0.631(EX01),
+  software region MY_all, internal version CPH2145_11.F.84_2840_202510121339.
+  Can you confirm in writing whether this exact retail model and release is
+  eligible for an official bootloader unlock or OPPO-authorized developer
+  program? If eligible, please provide the official policy and entry point.
+
+  Can an owner obtain an OPPO-signed full stock image for this release and
+  its verification instructions? If service-only, can an authorized center
+  restore this SKU when Android fails to boot, and when stock recovery also
+  fails? Which version would be installed, what rollback restrictions and
+  data loss apply, and is service available for a Malaysia-region unit
+  presented in Singapore? A service bulletin or case reference would help.
+
+  The support draft contains no personal identifiers. No inquiry was sent.

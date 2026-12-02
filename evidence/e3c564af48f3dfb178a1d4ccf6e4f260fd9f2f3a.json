@@ -1,0 +1,35 @@
+﻿{
+    "sha":  "e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a",
+    "node_id":  "C_kwDOIiQve9oAKGUzYzU2NGFmNDhmM2RmYjE3OGExZDRjY2Y2ZTRmMjYwZmQ5ZjJmM2E",
+    "url":  "https://api.github.com/repos/oppo-source/android_kernel_oppo_sm7250/git/commits/e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a",
+    "html_url":  "https://github.com/oppo-source/android_kernel_oppo_sm7250/commit/e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a",
+    "author":  {
+                   "name":  "pswbuild",
+                   "email":  "pswbuild@oppo.com",
+                   "date":  "2026-06-11T14:52:08Z"
+               },
+    "committer":  {
+                      "name":  "pswbuild",
+                      "email":  "pswbuild@oppo.com",
+                      "date":  "2026-06-11T14:52:08Z"
+                  },
+    "tree":  {
+                 "sha":  "0ea2fb941573db213fe845c04dc5ddd7aaa42ade",
+                 "url":  "https://api.github.com/repos/oppo-source/android_kernel_oppo_sm7250/git/trees/0ea2fb941573db213fe845c04dc5ddd7aaa42ade"
+             },
+    "message":  "Synchronize code for OPPO CPH2145_13.1.0.631(EX01)\nBased on QCOM release TAG:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009",
+    "parents":  [
+                    {
+                        "sha":  "07722d8e0db4d419134d9304dc67d310ff4482db",
+                        "url":  "https://api.github.com/repos/oppo-source/android_kernel_oppo_sm7250/git/commits/07722d8e0db4d419134d9304dc67d310ff4482db",
+                        "html_url":  "https://github.com/oppo-source/android_kernel_oppo_sm7250/commit/07722d8e0db4d419134d9304dc67d310ff4482db"
+                    }
+                ],
+    "verification":  {
+                         "verified":  false,
+                         "reason":  "unsigned",
+                         "signature":  null,
+                         "payload":  null,
+                         "verified_at":  null
+                     }
+}

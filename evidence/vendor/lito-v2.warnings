@@ -1,0 +1,219 @@
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:65.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l1@4000:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:74.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l2@4100:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:83.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l3@4200:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:92.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l4@4300:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:101.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l5@4400:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:110.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l6@4400:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:119.4-19: Warning (reg_format): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l7@4400:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:28.9-54: Warning (unit_address_vs_reg): /memory: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:502.42-505.5: Warning (unit_address_vs_reg): /reserved-memory/cont_splash_region: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/lito-oem-common.dtsi:42.41-45.19: Warning (unit_address_vs_reg): /reserved-memory/uio_mem_region: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/lito-oem-common.dtsi:47.41-50.19: Warning (unit_address_vs_reg): /reserved-memory/uio_oem_region: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:540.11-15: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:543.6-3769.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-pinctrl.dtsi:1.6-1873.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-pm.dtsi:1.6-164.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-gdsc.dtsi:1.6-165.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/msm-arm-smmu-lito.dtsi:3.6-384.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-regulators.dtsi:797.6-806.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:4.6-145.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-usb.dtsi:4.6-326.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-ion.dtsi:1.6-50.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-vidc.dtsi:5.6-233.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-bus.dtsi:3.6-1968.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-gpu.dtsi:1.6-457.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/sdxprairie-thermal-integrated.dtsi:3.6-130.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-thermal.dtsi:81.6-97.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-npu.dtsi:1.6-273.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/msm-rdbg.dtsi:1.6-26.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/ipcc-test.dtsi:3.6-38.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/ipcc-test-lito.dtsi:3.6-5.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-qupv3.dtsi:3.6-603.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1.6-3363.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:3.6-1617.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/msm-audio-lpass.dtsi:1.6-791.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-audio.dtsi:9.6-18.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:3.6-706.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde-pll.dtsi:1.6-67.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-camera.dtsi:21.6-42.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:1700.30-1710.4: Warning (unit_address_vs_reg): /soc/qcom,cpufreq-hw: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-thermal.dtsi:4.13-79.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:1720.18-1744.4: Warning (unit_address_vs_reg): /soc/qcom,devfreq-l3: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-vidc.dtsi:6.24-118.4: Warning (unit_address_vs_reg): /soc/qcom,vidc0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-vidc.dtsi:120.24-232.4: Warning (unit_address_vs_reg): /soc/qcom,vidc1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-bus.dtsi:4.25-1967.4: Warning (unit_address_vs_reg): /soc/ad-hoc-bus: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:3299.31-3311.4: Warning (unit_address_vs_reg): /soc/tpdm@6b26000: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:3313.27-3324.4: Warning (unit_address_vs_reg): /soc/tpdm@069a4000: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:9.28-37.4: Warning (unit_address_vs_reg): /soc/qcom,csiphy0: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-v2-camera.dtsi:2.14-4.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-v2-camera.dtsi:2.14-4.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:39.28-68.4: Warning (unit_address_vs_reg): /soc/qcom,csiphy1: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-v2-camera.dtsi:6.14-8.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-v2-camera.dtsi:6.14-8.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:70.28-98.4: Warning (unit_address_vs_reg): /soc/qcom,csiphy2: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-v2-camera.dtsi:10.14-12.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-v2-camera.dtsi:10.14-12.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:100.28-128.4: Warning (unit_address_vs_reg): /soc/qcom,csiphy3: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-v2-camera.dtsi:14.14-16.3
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-v2-camera.dtsi:14.14-16.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:130.22-223.4: Warning (unit_address_vs_reg): /soc/qcom,cci0: node has a reg or ranges property, but no unit name
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/kunlun_camera/lito-camera.dtsi:4.12-20.4
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:225.22-314.4: Warning (unit_address_vs_reg): /soc/qcom,cci1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:525.17-544.4: Warning (unit_address_vs_reg): /soc/qcom,cpas-cdm0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:552.24-588.4: Warning (unit_address_vs_reg): /soc/qcom,csid0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:590.22-621.4: Warning (unit_address_vs_reg): /soc/qcom,vfe0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:623.24-659.4: Warning (unit_address_vs_reg): /soc/qcom,csid1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:661.22-692.4: Warning (unit_address_vs_reg): /soc/qcom,vfe1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:694.34-727.4: Warning (unit_address_vs_reg): /soc/qcom,csid-lite0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:729.32-754.4: Warning (unit_address_vs_reg): /soc/qcom,vfe-lite0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:769.18-805.4: Warning (unit_address_vs_reg): /soc/qcom,a5: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:807.22-839.4: Warning (unit_address_vs_reg): /soc/qcom,ipe0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:841.22-873.4: Warning (unit_address_vs_reg): /soc/qcom,ipe1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:875.20-907.4: Warning (unit_address_vs_reg): /soc/qcom,bps: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:918.29-939.4: Warning (unit_address_vs_reg): /soc/qcom,jpegenc: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:941.29-962.4: Warning (unit_address_vs_reg): /soc/qcom,jpegdma: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:971.18-999.4: Warning (unit_address_vs_reg): /soc/qcom,fd: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:1007.22-1030.4: Warning (unit_address_vs_reg): /soc/qcom,lrme: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/camera/lito-camera.dtsi:1032.16-1616.4: Warning (unit_address_vs_reg): /soc/qcom,cam-cpas: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-audio.dtsi:46.31-49.6: Warning (unit_address_vs_reg): /soc/qcom,msm-audio-apr/qcom,q6core-audio/bolero-cdc/tx-macro@3220000: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-audio.dtsi:51.31-54.6: Warning (unit_address_vs_reg): /soc/qcom,msm-audio-apr/qcom,q6core-audio/bolero-cdc/rx-macro@3200000: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-audio.dtsi:56.33-59.6: Warning (unit_address_vs_reg): /soc/qcom,msm-audio-apr/qcom,q6core-audio/bolero-cdc/wsa-macro@3240000: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:4.26-314.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:214.10-219.6: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp/qcom,sde-sspp-dma-blocks/dgm@0: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:221.10-226.6: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp/qcom,sde-sspp-dma-blocks/dgm@1: node has a unit name, but no reg or ranges property
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:316.26-364.4: Warning (unit_address_vs_reg): /soc/qcom,sde_rscc: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:366.34-436.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_rotator: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:438.33-486.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi0_ctrl: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:488.33-535.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi1_ctrl: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:640.36-671.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi_phy0: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:673.36-704.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi_phy1: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde-pll.dtsi:2.36-19.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi0_pll: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde-pll.dtsi:21.36-37.4: Warning (unit_address_vs_reg): /soc/qcom,mdss_dsi1_pll: node has a reg or ranges property, but no unit name
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:512.51-515.5: Warning (unit_address_format): /reserved-memory/disp_rdump_region@0xa0000000: unit name should not have leading "0x"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/lito-oem-common.dtsi:54.49-57.19: Warning (unit_address_format): /reserved-memory/param_mem@0xCC200000: unit name should not have leading "0x"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/lito-oem-common.dtsi:60.46-69.12: Warning (unit_address_format): /reserved-memory/ramoops@0xB7E000000: unit name should not have leading "0x"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/lito-oem-common.dtsi:74.53-79.5: Warning (unit_address_format): /reserved-memory/kboot_uboot_logmem@0xB8200000: unit name should not have leading "0x"
+/home/builder/cph2145/result/lito-v2.dtb: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+/home/builder/cph2145/result/lito-v2.dtb: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+/home/builder/cph2145/result/lito-v2.dtb: Warning (simple_bus_reg): Failed prerequisite 'reg_format'
+/home/builder/cph2145/result/lito-v2.dtb: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+/home/builder/cph2145/result/lito-v2.dtb: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:64.28-71.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l1@4000: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3925.6-3929.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:64.28-71.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l1@4000: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3925.6-3929.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:73.28-80.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l2@4100: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3931.6-3935.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:73.28-80.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l2@4100: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3931.6-3935.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:82.28-89.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l3@4200: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3937.6-3941.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:82.28-89.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l3@4200: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3937.6-3941.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:91.28-98.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l4@4300: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3943.6-3947.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:91.28-98.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l4@4300: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3943.6-3947.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:100.28-107.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l5@4400: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3949.6-3953.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:100.28-107.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l5@4400: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3949.6-3953.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:109.28-116.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l6@4400: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3955.6-3958.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:109.28-116.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l6@4400: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3955.6-3958.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:118.28-125.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l7@4400: Relying on default #address-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3960.6-3963.3
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/pm8008.dtsi:118.28-125.5: Warning (avoid_default_addr_size): /soc/i2c@98c000/qcom,pm8008@9/qcom,pm8008-regulator/qcom,pm8008-l7@4400: Relying on default #size-cells value
+  also defined at /home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:3960.6-3963.3
+/home/builder/cph2145/result/lito-v2.dtb: Warning (avoid_unnecessary_addr_size): Failed prerequisite 'avoid_default_addr_size'
+/home/builder/cph2145/result/lito-v2.dtb: Warning (unique_unit_address): Failed prerequisite 'avoid_default_addr_size'
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:598.38-608.4: Warning (interrupt_provider): /soc/interrupt-controller@17a00000: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:610.36-618.4: Warning (interrupt_provider): /soc/interrupt-controller@b220000: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito.dtsi:2133.31-2140.4: Warning (interrupt_provider): /soc/qcom,ipcc@408000: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-pinctrl.dtsi:2.24-1872.4: Warning (interrupt_provider): /soc/pinctrl@f000000: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:21.31-25.5: Warning (interrupt_provider): /soc/qcom,smp2p-mpss/slave-kernel: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:33.39-37.5: Warning (interrupt_provider): /soc/qcom,smp2p-mpss/qcom,smp2p-ipa-1-in: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:39.41-43.5: Warning (interrupt_provider): /soc/qcom,smp2p-mpss/qcom,smp2p-wlan-1-in: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:62.31-66.5: Warning (interrupt_provider): /soc/qcom,smp2p-adsp/slave-kernel: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:73.43-77.5: Warning (interrupt_provider): /soc/qcom,smp2p-adsp/qcom,sleepstate-in: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:84.39-88.5: Warning (interrupt_provider): /soc/qcom,smp2p-adsp/qcom,smp2p-rdbg2-in: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:106.31-110.5: Warning (interrupt_provider): /soc/qcom,smp2p-cdsp/slave-kernel: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:117.39-121.5: Warning (interrupt_provider): /soc/qcom,smp2p-cdsp/qcom,smp2p-rdbg5-in: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-smp2p.dtsi:139.30-143.5: Warning (interrupt_provider): /soc/qcom,smp2p-npu/slave-kernel: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-sde.dtsi:4.26-314.4: Warning (interrupt_provider): /soc/qcom,mdss_mdp: Missing #address-cells in interrupt provider
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:26.11-33.6: Warning (graph_port): /soc/replicator@6046000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:57.11-63.6: Warning (graph_port): /soc/replicator@6b06000/ports/port@0: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:65.11-71.6: Warning (graph_port): /soc/replicator@6b06000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:73.11-80.6: Warning (graph_port): /soc/replicator@6b06000/ports/port@2: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:124.11-131.6: Warning (graph_port): /soc/tmc@6b05000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:159.11-166.6: Warning (graph_port): /soc/funnel@6b04000/ports/port@1: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:168.11-175.6: Warning (graph_port): /soc/funnel@6b04000/ports/port@2: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:177.11-184.6: Warning (graph_port): /soc/funnel@6b04000/ports/port@3: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:186.11-193.6: Warning (graph_port): /soc/funnel@6b04000/ports/port@4: graph node unit address error, expected "7"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:225.11-232.6: Warning (graph_port): /soc/tpda@6b08000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:234.11-241.6: Warning (graph_port): /soc/tpda@6b08000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:345.11-352.6: Warning (graph_port): /soc/funnel@6045000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:354.11-361.6: Warning (graph_port): /soc/funnel@6045000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:439.11-446.6: Warning (graph_port): /soc/funnel@6041000/ports/port@1: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:448.11-454.6: Warning (graph_port): /soc/funnel@6041000/ports/port@2: graph node unit address error, expected "7"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:482.11-489.6: Warning (graph_port): /soc/funnel@6005000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:491.11-498.6: Warning (graph_port): /soc/funnel@6005000/ports/port@2: graph node unit address error, expected "3"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:574.11-581.6: Warning (graph_port): /soc/tpda@6004000/ports/port@3: graph node unit address error, expected "4"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:583.11-590.6: Warning (graph_port): /soc/tpda@6004000/ports/port@4: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:592.11-599.6: Warning (graph_port): /soc/tpda@6004000/ports/port@5: graph node unit address error, expected "9"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:601.11-608.6: Warning (graph_port): /soc/tpda@6004000/ports/port@6: graph node unit address error, expected "a"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:610.11-617.6: Warning (graph_port): /soc/tpda@6004000/ports/port@7: graph node unit address error, expected "b"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:619.11-626.6: Warning (graph_port): /soc/tpda@6004000/ports/port@8: graph node unit address error, expected "c"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:628.11-635.6: Warning (graph_port): /soc/tpda@6004000/ports/port@9: graph node unit address error, expected "d"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:637.12-644.6: Warning (graph_port): /soc/tpda@6004000/ports/port@10: graph node unit address error, expected "e"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:646.12-653.6: Warning (graph_port): /soc/tpda@6004000/ports/port@11: graph node unit address error, expected "f"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:655.12-662.6: Warning (graph_port): /soc/tpda@6004000/ports/port@12: graph node unit address error, expected "10"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:927.12-934.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@10: graph node unit address error, expected "a"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:936.12-943.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@11: graph node unit address error, expected "b"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:945.12-952.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@12: graph node unit address error, expected "c"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:954.12-960.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@13: graph node unit address error, expected "d"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:962.12-969.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@14: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:971.12-978.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@15: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:980.12-987.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@16: graph node unit address error, expected "2"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:989.12-996.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@17: graph node unit address error, expected "3"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:998.12-1005.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@18: graph node unit address error, expected "4"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1007.12-1014.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@19: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1016.12-1023.6: Warning (graph_port): /soc/funnel@6c2d000/ports/port@20: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1088.11-1095.6: Warning (graph_port): /soc/tpda@6843000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1142.11-1149.6: Warning (graph_port): /soc/funnel@6983000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1151.11-1158.6: Warning (graph_port): /soc/funnel@6983000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1160.11-1167.6: Warning (graph_port): /soc/funnel@6983000/ports/port@3: graph node unit address error, expected "2"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1249.11-1256.6: Warning (graph_port): /soc/funnel@6c3b000/ports/port@1: graph node unit address error, expected "2"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1258.11-1265.6: Warning (graph_port): /soc/funnel@6c3b000/ports/port@2: graph node unit address error, expected "4"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1267.11-1274.6: Warning (graph_port): /soc/funnel@6c3b000/ports/port@3: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1276.11-1283.6: Warning (graph_port): /soc/funnel@6c3b000/ports/port@4: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1285.11-1292.6: Warning (graph_port): /soc/funnel@6c3b000/ports/port@5: graph node unit address error, expected "7"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1469.11-1476.6: Warning (graph_port): /soc/funnel@6c44000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1478.11-1485.6: Warning (graph_port): /soc/funnel@6c44000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1487.11-1494.6: Warning (graph_port): /soc/funnel@6c44000/ports/port@3: graph node unit address error, expected "2"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1496.11-1503.6: Warning (graph_port): /soc/funnel@6c44000/ports/port@4: graph node unit address error, expected "3"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1545.11-1552.6: Warning (graph_port): /soc/funnel@6846000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1600.11-1607.6: Warning (graph_port): /soc/funnel@6e05000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1675.11-1682.6: Warning (graph_port): /soc/funnel@6c0b000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1731.11-1738.6: Warning (graph_port): /soc/funnel@6902000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1794.11-1801.6: Warning (graph_port): /soc/funnel@6042000/ports/port@2: graph node unit address error, expected "4"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1803.11-1810.6: Warning (graph_port): /soc/funnel@6042000/ports/port@3: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1838.11-1845.6: Warning (graph_port): /soc/funnel@6804000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1847.11-1854.6: Warning (graph_port): /soc/funnel@6804000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:1905.11-1912.6: Warning (graph_port): /soc/funnel@680c000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2017.11-2024.6: Warning (graph_port): /soc/tpda@6803000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2026.11-2033.6: Warning (graph_port): /soc/tpda@6803000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2122.11-2129.6: Warning (graph_port): /soc/funnel@7810000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2194.11-2201.6: Warning (graph_port): /soc/tpda@7832000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2248.11-2255.6: Warning (graph_port): /soc/tpda@7862000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2302.11-2309.6: Warning (graph_port): /soc/tpda@78c0000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2357.11-2364.6: Warning (graph_port): /soc/tpda@78d0000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2411.11-2418.6: Warning (graph_port): /soc/funnel@7800000/ports/port@1: graph node unit address error, expected "0"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2420.11-2427.6: Warning (graph_port): /soc/funnel@7800000/ports/port@2: graph node unit address error, expected "1"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2429.11-2436.6: Warning (graph_port): /soc/funnel@7800000/ports/port@3: graph node unit address error, expected "2"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2438.11-2445.6: Warning (graph_port): /soc/funnel@7800000/ports/port@4: graph node unit address error, expected "3"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2447.11-2454.6: Warning (graph_port): /soc/funnel@7800000/ports/port@5: graph node unit address error, expected "4"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2456.11-2463.6: Warning (graph_port): /soc/funnel@7800000/ports/port@6: graph node unit address error, expected "5"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2465.11-2472.6: Warning (graph_port): /soc/funnel@7800000/ports/port@7: graph node unit address error, expected "6"
+/home/builder/cph2145/vendor/qcom/proprietary/devicetree-4.19/oplus/../qcom/lito-coresight.dtsi:2474.11-2481.6: Warning (graph_port): /soc/funnel@7800000/ports/port@8: graph node unit address error, expected "7"

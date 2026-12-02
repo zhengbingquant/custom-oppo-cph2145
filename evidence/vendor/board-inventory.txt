@@ -1,0 +1,100 @@
+CPH2145 compiled merged device tree inventory
+=============================================
+  merged-kunlun-20251-v2-mtp-overlay.dtb: 736617 bytes, 3578 nodes, sha256=eb0a565ac7b18959...
+    model=['Qualcomm Technologies, Inc. Lito v2 SoC'] overlay_dtsi_no=[20251] overlay_pcb_range=[22, 54] overlay_msm_id=[400, 131072, 440, 131072]
+  merged-kunlun-20251_t0-v2-mtp-overlay.dtb: 732934 bytes, 3560 nodes, sha256=9fa966a78b9b5819...
+    model=['Qualcomm Technologies, Inc. Lito v2 SoC'] overlay_dtsi_no=[20251] overlay_pcb_range=[0, 22] overlay_msm_id=[400, 131072, 440, 131072]
+  merged-kunlun-20251-mtp-overlay.dtb: 734522 bytes, 3562 nodes, sha256=7cc1fa5c25139e61...
+    model=['Qualcomm Technologies, Inc. Lito SoC'] overlay_dtsi_no=[20251] overlay_pcb_range=[22, 54] overlay_msm_id=[400, 65536, 440, 65536]
+  merged-kunlun-20251_t0-mtp-overlay.dtb: 730839 bytes, 3544 nodes, sha256=8ffc7130947164a9...
+    model=['Qualcomm Technologies, Inc. Lito SoC'] overlay_dtsi_no=[20251] overlay_pcb_range=[0, 22] overlay_msm_id=[400, 65536, 440, 65536]
+
+Leading candidate (kunlun-20251-v2 on lito-v2):
+  chosen.bootargs: ['rcupdate.rcu_expedited=1 rcu_nocbs=0-7 earlycon=msm_geni_serial,0x888000 kpti=off']
+
+UART, storage, USB, GPU, wireless, biometrics:
+  /soc/bt_wcn3990: ['qca,wcn3990']
+  /soc/goodix_fp: ['goodix,goodix_fp']
+  /soc/goodix_fp/power_source_1: []
+  /soc/gpio_keys/vol_down: [] label=['volume_down'] code=114
+  /soc/gpio_keys/vol_up: [] label=['volume_up'] code=115
+  /soc/oplus_fp_common: ['oplus,fp_common']
+  /soc/oplus_fp_common/goodix_optical_G3S: []
+  /soc/oplus_fp_common/jiiov_0302: []
+  /soc/qcom,icnss@18800000: ['qcom,icnss']
+  /soc/qcom,icnss@18800000/qcom,smp2p_map_wlan_1_in: []
+  /soc/qcom,kgsl-3d0@3d00000: ['qcom,kgsl-3d0', 'qcom,kgsl-3d'] label=['kgsl-3d0']
+  /soc/qcom,kgsl-3d0@3d00000/qcom,cpu-to-gpu-cfg-path: []
+  /soc/qcom,kgsl-3d0@3d00000/qcom,gpu-mempools: ['qcom,gpu-mempools']
+  /soc/qcom,kgsl-3d0@3d00000/qcom,gpu-pwrlevel-bins: ['qcom,gpu-pwrlevel-bins']
+  /soc/qcom,qup_uart@888000: ['qcom,msm-geni-console']
+  /soc/qcom,qup_uart@894000: ['qcom,msm-geni-serial-hs']
+  /soc/ssusb@a600000: ['qcom,dwc-usb3-msm']
+  /soc/ssusb@a600000/dwc3@a600000: ['snps,dwc3']
+  /soc/ufshc@1d84000: ['qcom,ufshc']
+
+Primary display panel:
+  /soc/qcom,mdss_mdp/qcom,mdss_dsi_oppo20111samsung_ams643ye01_1080_2400_cmd: ['samsung ams643ye01 amoled fhd+ panel']
+    timing@0: 1080x2400 @ 60Hz
+    timing@1: 1080x2400 @ 90Hz
+
+Active I2C/SPI peripherals:
+  /soc/i2c@880000/nq@28: ['nxp,pn544']
+  /soc/i2c@884000/da9313-divider@68: ['oplus,da9313-divider']
+  /soc/i2c@884000/mp2650-charger@5c: ['oplus,mp2650-charger']
+  /soc/i2c@984000/Focaltech20111@38: ['focaltech,fts']
+  /soc/i2c@984000/Goodix19125@5d: ['Goodix-gt9886']
+  /soc/i2c@984000/synaptics19007@20: ['synaptics-s3706']
+  /soc/i2c@98c000/fsa4480@43: ['qcom,fsa4480-i2c']
+  /soc/i2c@98c000/qcom,pm8008@8: ['qcom,i2c-pmic']
+  /soc/i2c@98c000/qcom,pm8008@9: ['qcom,i2c-pmic']
+  /soc/i2c@98c000/tfa98xx@34: ['nxp,tfa98xx']
+  /soc/i2c@994000/bq27541-battery@55: ['oplus,bq27541-battery']
+  /soc/i2c@994000/rk826_fastcg@0a: ['oplus,rk826-fastcg']
+  /soc/i2c@994000/sy6610_fastcg@06: ['oplus,sy6610-fastcg']
+  /soc/i2c@994000/tps65132@3e: ['ti,tps65132']
+
+PMICs on SPMI:
+  /soc/qcom,spmi@c440000/qcom,pm7250b@2: ['qcom,spmi-pmic'] -> adc_tm@3500, bcl-soc, bcl@1d00, clock-controller@5b00, pinctrl@c000, qcom,power-on@800, qcom,qpnp-smb5, qcom,revid@100, qcom,temp-alarm@2400, qcom,usb-pdphy@1700, vadc@3100
+  /soc/qcom,spmi@c440000/qcom,pm7250b@3: ['qcom,spmi-pmic'] -> qcom,vibrator@5300
+  /soc/qcom,spmi@c440000/qcom,pm8150@0: ['qcom,spmi-pmic'] -> adc_tm@3500, clock-controller@5b00, pinctrl@c000, qcom,pm8150_rtc, qcom,power-on@800, qcom,temp-alarm@2400, sdam@b100, vadc@3100
+  /soc/qcom,spmi@c440000/qcom,pm8150@1: ['qcom,spmi-pmic'] -> 
+  /soc/qcom,spmi@c440000/qcom,pm8150l@4: ['qcom,spmi-pmic'] -> adc_tm@3500, bcl@3d00, clock-controller@5b00, flash_led, pinctrl@c000, qcom,power-on@800, qcom,revid@100, qcom,temp-alarm@2400, vadc@3100
+  /soc/qcom,spmi@c440000/qcom,pm8150l@5: ['qcom,spmi-pmic'] -> qcom,amoled, qcom,leds@d000, qcom,leds@d300, qcom,pwms@b100, qcom,pwms@bc00
+  /soc/qcom,spmi@c440000/qcom,pmk8002@6: ['qcom,spmi-pmic'] -> 
+  /soc/qcom,spmi@c440000/qcom,pmk8002@7: ['qcom,spmi-pmic'] -> 
+
+Key reserved-memory regions (static):
+  cdsp_sec_regions@9f400000: 0x9f400000 + 0xc00000 (12288 KiB)
+  cont_splash_region: 0xa0000000 + 0x2300000 (35840 KiB)
+  dfps_data_region@a2300000: 0xa2300000 + 0x100000 (1024 KiB)
+  disp_rdump_region@0xa0000000: 0xa0000000 + 0x2300000 (35840 KiB)
+  hyp_region@80000000: 0x80000000 + 0x600000 (6144 KiB)
+  kboot_uboot_logmem@0xB8200000: 0xb8200000 + 0x100000 (1024 KiB)
+  modem_wlan_region@8c000000: 0x8c000000 + 0xf800000 (253952 KiB)
+  param_mem@0xCC200000: 0xcc200000 + 0x100000 (1024 KiB)
+  pil_adsp_region@89200000: 0x89200000 + 0x2800000 (40960 KiB)
+  pil_camera_region@86000000: 0x9b800000 + 0x500000 (5120 KiB)
+  pil_cdsp_region@87400000: 0x9cc00000 + 0x1e00000 (30720 KiB)
+  pil_cvp_region@86f00000: 0x9c700000 + 0x500000 (5120 KiB)
+  pil_gpu_region@8bc15400: 0x8bc15400 + 0x2000 (8 KiB)
+  pil_ipa_fw_region@8bc00000: 0x8bc00000 + 0x10000 (64 KiB)
+  pil_ipa_gsi_region@8bc10000: 0x8bc10000 + 0x5400 (21 KiB)
+  pil_npu_region@86500000: 0x9bd00000 + 0x500000 (5120 KiB)
+  pil_video_region@86a00000: 0x9c200000 + 0x500000 (5120 KiB)
+  pil_wlan_fw_region@8ba00000: 0x8ba00000 + 0x200000 (2048 KiB)
+  qtee_apps_region@81e00000: 0x81e00000 + 0x6800000 (106496 KiB)
+  ramoops@0xB7E000000: 0xb7e00000 + 0x400000 (4096 KiB)
+  removed_region@80b00000: 0x80b00000 + 0x1300000 (19456 KiB)
+  res_xbl_uefi_log_region@80880000: 0x80880000 + 0x14000 (80 KiB)
+  reserved-memory@80860000: 0x80860000 + 0x20000 (128 KiB)
+  reserved_pil_mem_region@8bc17400: 0x8bc17400 + 0x3e8c00 (4003 KiB)
+  sec_apps_region@808ff000: 0x808ff000 + 0x1000 (4 KiB)
+  smem_region@80900000: 0x80900000 + 0x200000 (2048 KiB)
+  uio_mem_region: 0x9ea00000 + 0x200000 (2048 KiB)
+  uio_oem_region: 0x9ec00000 + 0x100000 (1024 KiB)
+  xbl_aop_region@80700000: 0x80700000 + 0x160000 (1408 KiB)
+
+Structural differences vs kunlun-20251_t0-v2 (PCB 0..22):
+  Added in v2 (PCB 22..54): ['/soc/i2c@884000/da9313-divider@68', '/soc/i2c@884000/mp2650-charger@5c', '/soc/i2c@994000/rk826_fastcg@0a', '/soc/i2c@994000/sy6610_fastcg@06/vooc_charge_strategy_30w', '/soc/i2c@994000/sy6610_fastcg@06/vooc_charge_strategy_65w', '/soc/oplus,track-charge', '/soc/pinctrl@f000000/qupv3_se1_i2c_pulldown', '/soc/pinctrl@f000000/qupv3_se1_i2c_pulldown/config', '/soc/pinctrl@f000000/qupv3_se1_i2c_pulldown/mux', '/soc/pinctrl@f000000/qupv3_se1_i2c_pullup', '/soc/pinctrl@f000000/qupv3_se1_i2c_pullup/config', '/soc/pinctrl@f000000/qupv3_se1_i2c_pullup/mux']
+  Only in t0-v2 (PCB 0..22): ['/soc/i2c@994000/da9313-divider@68', '/soc/i2c@994000/mp2650-charger@5c']

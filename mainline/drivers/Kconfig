@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config DRM_PANEL_SAMSUNG_AMS643YE01
+	tristate "Samsung AMS643YE01 1080x2400 AMOLED DSI panel"
+	depends on OF
+	depends on DRM_MIPI_DSI
+	depends on BACKLIGHT_CLASS_DEVICE
+	select DRM_DISPLAY_DSC_HELPER
+	help
+	  Say Y here to enable support for the Samsung AMS643YE01 6.43"
+	  1080x2400 60/90Hz command-mode AMOLED panel found on the
+	  OPPO Reno5 5G / Find X3 Lite 5G (CPH2145, SM7250).

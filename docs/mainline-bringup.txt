@@ -1,0 +1,117 @@
+OPPO CPH2145 | Mainline SM7250 board support preparation | 25 November 2026
+
+Overview
+  mainline/sm7250-oppo-cph2145.dts translates the compiled vendor board
+  description (out/vendor/merged-kunlun-20251-v2-mtp-overlay.dtb, leading
+  candidate for project 20251, SoC ID 400 rev 2.0, hw_version 40) into an
+  upstream Linux SM7250 device tree following arch/arm64/boot/dts/qcom/
+  conventions, accompanied by an upstream-style MIPI-DSI DRM panel driver
+  for the Samsung AMS643YE01 AMOLED panel
+  (mainline/drivers/panel-samsung-ams643ye01.c).
+
+  Because upstream Linux sm7250.dtsi is still progressing on linux-arm-msm
+  (v12 base series: lore.kernel.org/all/20261104-master-v12-0-57fbe9eef978@gmail.com/),
+  mainline/stubs/ supplies minimal offline DTC validation stubs (matching
+  the exact SM7250 register bases from merged-kunlun-20251-v2-mtp-overlay.dtb)
+  so Debian dtc can validate syntax, cell counts, phandles and addresses
+  offline with zero warnings. Replace mainline/stubs/ with the upstream
+  kernel's arch/arm64/boot/dts/qcom/ and include/dt-bindings/ directories
+  when compiling inside a mainline Linux source tree. Do not boot a DTB
+  built against the offline stubs on real hardware.
+
+Verified hardware parity (scripts/check-mainline-dts.py & check-panel-driver.py)
+  Every address, size, GPIO pin, regulator bound, firmware basename, and
+  display DCS/PPS sequence is programmatically cross-checked against
+  out/vendor/merged-kunlun-20251-v2-mtp-overlay.dtb:
+    - Earlycon / debug console UART: QUPv3_0 SE2 at 0x00888000 (serial0)
+    - Bluetooth HCI UART: QUPv3_0 SE5 at 0x00894000 (hsuart0, WCN3990 BT,
+      rails s4a/l14a/l2c/l10c, swctrl-gpios = tlmm:73)
+    - UFS host controller: ufshc@1d84000, rails PM8150L LDO7 (2.704-3.304V,
+      800mA) and PM8150 SMPS4 (1.800V, 800mA)
+    - USB Type-C DWC3 controller: 0x0a600000 (peripheral mode for bring-up)
+    - PMICs on SPMI (0x0c440000): PM8150 (SID 0/1), PM7250B (SID 2/3),
+      PM8150L (SID 4/5 incl. AMOLED LAB/IBB), PMK8002 (SID 6/7), plus
+      PM8008 I2C sub-PMICs (@0x08/@0x09 on i2c9)
+    - All 12 board RPMh regulators verified against vendor min/max uV bounds:
+      PM8150: s4a (1.8V), l1a (0.352-0.952V), l10a (3.0-3.304V),
+              l13a (3.008-3.304V), l14a (1.616-1.984V), l16a (3.0-3.304V)
+      PM8150L: l1c (1.8-1.896V), l2c (1.144-1.328V), l7c (2.704-3.304V),
+               l9c (2.704-3.304V), l10c (3.0-3.312V), l11c (3.0-3.312V)
+    - GPIO buttons: Volume Up on PM8150L GPIO 5 (active-low, wakeup),
+      Volume Down on PM7250B GPIO 3 (active-low, wakeup)
+    - Primary panel: Samsung AMS643YE01 6.43" 1080x2400 (68mm x 152mm)
+      4-lane DSI command-mode AMOLED with DSC 1.1 (2 slices/line, 540x30),
+      60Hz/90Hz (hfp=8, hbp=8, hpw=24, vfp=8, vbp=6, vpw=4), rails
+      vdd=l16a & vddio=l1c, reset=pm8150l:3, te=tlmm:10, OF graph linked
+      to mdss_dsi0_out. Full extracted DCS sequences in
+      evidence/vendor/ams643ye01-dcs.txt; upstream-style driver in
+      mainline/drivers/panel-samsung-ams643ye01.c (verified byte-for-byte
+      against vendor DTB and compiled to AArch64 ELF object with Clang
+      -Wall -Wextra -Werror via scripts/check-panel-driver.py).
+    - Touchscreen: Goodix GT9886 (@0x5d on i2c7, IRQ=tlmm:9, RST=tlmm:8,
+      vddio=l1c, avdd=l13a; Focaltech @0x38 / Synaptics S3706 @0x20 also
+      listed in vendor overlay)
+    - Smart PA & audio switch: NXP TFA98xx (@0x34 on i2c9, vdd=s4a,
+      RST=tlmm:58) and FSA4480 (@0x43 on i2c9)
+    - WCN3990 Wi-Fi (0x18800000): 5 RPMh rails (l1a, l14a, l2c, l10c, l11c)
+      bound with wlan_mem (0x8ba00000 + 0x200000)
+    - Remoteprocs, GPU & video codec: ADSP (0x3000000, adsp.mdt), CDSP
+      (0x8300000, cdsp.mdt), MPSS (0x4080000, modem.mdt), Adreno 620v2 GPU
+      (0x3d00000, a620_zap.mbn), Venus video codec (0xaa00000, venus.mbn)
+    - Bootloader continuous splash: 0xa0000000 + 35 MiB (0x2300000)
+    - Pstore ramoops: 0xb7e00000 + 4 MiB (record/console/ftrace 256 KiB,
+      pmsg 2 MiB); XBL kboot log at 0xb8200000 + 1 MiB
+    - Complete reserved-memory map (12 core firmware/diagnostic regions
+      cross-checked against vendor DTB)
+
+Subsystem bring-up order and upstream readiness (Milestone 5 & 6)
+  Stage 1 - Early boot & diagnostics (enabled in DTS)
+    - Serial console (uart2 @ 0x888000, qcom,geni-debug-uart)
+    - Pstore ramoops (0xb7e00000) for post-crash kernel log capture
+    - GPIO keys (pm8150l_gpios:5, pm7250b_gpios:3)
+    - Portable initramfs 0.3 with /bin/sysdiag, /bin/cphctl and /bin/fbui
+
+  Stage 2 - Core storage & host link (enabled in DTS; read-only first)
+    - UFS (ufs_mem_hc @ 0x1d84000, upstream ufs-qcom): mount read-only first
+    - USB peripheral gadget (usb_1 @ 0x0a600000, upstream dwc3-qcom) for
+      USB serial/network console when UART pads are not wired
+
+  Stage 3 - Display & input (kept disabled until hardware verification)
+    - simple-framebuffer at 0xa0000000 (1080x2400): confirm bootloader
+      pixel format and clock/power-domain keep-alive before enabling;
+      simpledrm.ko + /bin/fbui are pre-packed in Portable OS 0.3
+    - Native DRM/MSM DSI panel driver (mainline/drivers/panel-samsung-ams643ye01.c):
+      caps default backlight at vendor normal max (2047/0x7ff, HBM gated);
+      requires PM8150L AMOLED LAB/IBB and PM8008 L5 (vout) sequencing
+    - Touchscreen on i2c7 (0x984000): confirm mounted IC before enabling
+
+  Stage 4 - GPU, connectivity, audio & peripherals (disabled)
+    - GPU: Adreno 620v2 (0x3d00000, upstream drm/msm a6xx + a620_zap.mbn)
+    - Video: Venus (0xaa00000, upstream venus + venus.mbn)
+    - Wi-Fi/BT: WCN3990 (upstream ath10k_snoc + hci_qca; needs board BDF
+      and signed modem/wlan firmware blobs from stock)
+    - Audio: WCD938x + Bolero/LPASS + NXP TFA98xx + FSA4480 (needs ADSP fw)
+    - NFC: NXP PN557/PN544 (@0x28 on i2c0, IRQ=34, VEN=11, FWDL=35)
+    - Fingerprint: Goodix optical G3S (IRQ=112, RST=63, PWR=pm8150:7, LDO=l9c)
+
+  Stage 5 - Power & charging (HARDWARE PROTECTION GATE - DISABLED)
+    - i2c1 (0x884000): MP2650 charger (@0x5c) and DA9313 charge divider
+      (@0x68) on PCB 22..54 (moved from i2c11 on T0 PCB 0..22)
+    - i2c11 (0x994000): BQ27541 fuel gauge (@0x55) and SuperVOOC MCUs
+      (RK826 @0x0a, SY6610 @0x06)
+    - Both buses remain status="disabled" in mainline/sm7250-oppo-cph2145.dts
+      and are enforced disabled by scripts/check-mainline-dts.py. Do not
+      enable accelerated charging until battery temperature sensing,
+      voltage/current limits and fuel-gauge telemetry are verified.
+
+Current blockers for physical bring-up
+  1. Bootloader lock & recovery gate (docs/recovery-and-eligibility.txt):
+     no official OPPO unlock path or verified full-image MY restore kit.
+  2. Unverified shipping DTBO index 28: confirm against an authentic stock
+     DTBO image using scripts/bootimg.py inspect-dtbo --entry 28 that PCB
+     range 22..54 (kunlun-20251-v2) is the exact entry selected on this unit.
+  3. Upstream SM7250 kernel maturity: track the upstream sm7250.dtsi series
+     on linux-arm-msm for RPMh clocks, GCC, DISPCC, UFS, USB and SNOC nodes.
+  4. Proprietary subsystem firmware: ADSP, CDSP, MPSS, WLAN BDF, GPU ZAP,
+     Venus and camera ISP firmware remain binary dependencies separate from
+     the open kernel sources.

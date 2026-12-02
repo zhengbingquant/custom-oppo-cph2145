@@ -1,0 +1,6 @@
+ARM64 Image bytes 42657808
+ARM64 header text offset and image size (524288, 51372032)
+SHA-256 24589e2cd52efe9b65d317af653322109c2d5a714ddb549f906a08b934df092e
+Banner Linux version 4.19.157-perf (local@offline) (Debian clang version 14.0.6, GNU ld (binutils-2.27-bd24d23f) 2.27.0.20170315) #5 SMP PREEMPT Sun Oct 12 13:07:42 CST 2025
+Stock configuration symbols 5239 differences {'CONFIG_CLANG_VERSION': ('100007', '140006')}
+Module signature enforcement y

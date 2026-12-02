@@ -1,0 +1,49 @@
+filename:       /home/builder/cph2145/kbuild/drivers/char/rdbg.ko
+description:    rdbg module
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           rdbg
+intree:         Y
+depends:        
+a5a61221a7a15bf45621b8d76e464014413f5b4c83914f14505483a55ec4660e  cph2145/kbuild/drivers/char/rdbg.ko
+filename:       /home/builder/cph2145/kbuild/drivers/media/platform/msm/dvb/adapter/mpq-adapter.ko
+description:    Qualcomm Technologies Inc. MPQ adapter
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           mpq_adapter
+intree:         Y
+depends:        
+parm:           adapter_nr:DVB adapter numbers (array of short)
+22a5c6c772c305d56d89f9aaa4d79ea8ac2769bf19055295e08fbdf436964599  cph2145/kbuild/drivers/media/platform/msm/dvb/adapter/mpq-adapter.ko
+filename:       /home/builder/cph2145/kbuild/drivers/media/platform/msm/dvb/demux/mpq-dmx-hw-plugin.ko
+description:    Qualcomm Technologies Inc. demux software plugin
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           mpq_dmx_hw_plugin
+intree:         Y
+depends:        mpq-adapter
+116b78d95d7462d325a46b543f4af50e357018b3459acfe0158257c3c7c6808c  cph2145/kbuild/drivers/media/platform/msm/dvb/demux/mpq-dmx-hw-plugin.ko
+filename:       /home/builder/cph2145/kbuild/drivers/soc/oplus/system/last_boot_reason/last_boot_reason.ko
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           last_boot_reason
+intree:         Y
+depends:        
+48d9eaad9b6416a85afe85fb1ce5c9b2e5be803d30de67715a853a268a3a7030  cph2145/kbuild/drivers/soc/oplus/system/last_boot_reason/last_boot_reason.ko
+filename:       /home/builder/cph2145/kbuild/drivers/soc/qcom/llcc_perfmon.ko
+description:    QCOM LLCC PMU MONITOR
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           llcc_perfmon
+intree:         Y
+depends:        
+72cbdb9979d881d07944620b1b734cbc5bf8c9f5d9459ea5feee0d46868fc0a0  cph2145/kbuild/drivers/soc/qcom/llcc_perfmon.ko
+filename:       /home/builder/cph2145/kbuild/drivers/video/backlight/lcd.ko
+license:        GPL
+author:         Jamey Hicks <jamey.hicks@hp.com>, Andrew Zabolotny <zap@homelink.ru>
+description:    LCD Lowlevel Control Abstraction
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           lcd
+intree:         Y
+depends:        
+3b9db6fe7476c4cefbda3020191c739d2d69e0d1b33a857f59eaca2b07667caa  cph2145/kbuild/drivers/video/backlight/lcd.ko

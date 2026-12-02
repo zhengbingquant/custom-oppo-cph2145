@@ -1,0 +1,17 @@
+Debian clang version 14.0.6
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+GNU ld (binutils-2.27-bd24d23f) 2.27.0.20170315
+Copyright (C) 2016 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
+Version: DTC 1.6.1
+35bbc985ea0395be38f55adb002f5627ad8dccc22199be635ede4478b81b5efb  /mnt/cph2145/stock.config
+# SPDX-License-Identifier: GPL-2.0
+VERSION = 4
+PATCHLEVEL = 19
+SUBLEVEL = 157
+EXTRAVERSION =
+NAME = "People's Front"

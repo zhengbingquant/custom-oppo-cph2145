@@ -1,0 +1,632 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Device tree for OPPO Reno5 5G / Find X3 Lite 5G (CPH2145, project 20251)
+ * SoC: Qualcomm Snapdragon 765G (SM7250 / Lito v2, SoC ID 400 rev 2.0)
+ *
+ * Derived offline from the compiled vendor merged DTB
+ * (merged-kunlun-20251-v2-mtp-overlay.dtb, PCB range 22..54, matching
+ * bootloader-reported project=20251, SoC ID=400 rev 2.0, hw_version=40).
+ *
+ * IMPORTANT BRING-UP & SAFETY NOTES:
+ * - Physical handset boot has NOT been performed (bootloader locked,
+ *   no verified official unlock or full-image MY restore path).
+ * - DTBO index 28 in the shipping image has not been independently
+ *   inspected yet; verify against an authenticated stock image before
+ *   treating this revision as final for a specific unit.
+ * - Proprietary accelerated charging ICs (MP2650, DA9313, RK826, SY6610)
+ *   are intentionally omitted / kept disabled until battery temperature,
+ *   fuel-gauge and current-limit protections are verified (Roadmap #5).
+ */
+
+/dts-v1/;
+
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/input/linux-event-codes.h>
+#include <dt-bindings/interrupt-controller/irq.h>
+#include <dt-bindings/regulator/qcom,rpmh-regulator.h>
+#include "sm7250.dtsi"
+#include "pm8150.dtsi"
+#include "pm8150l.dtsi"
+#include "pm7250b.dtsi"
+
+/ {
+	model = "OPPO Reno5 5G / Find X3 Lite 5G (CPH2145)";
+	compatible = "oppo,cph2145", "qcom,sm7250";
+	chassis-type = "handset";
+
+	/* Required by Qualcomm ABL when matching multi-DTB images */
+	qcom,msm-id = <400 0x20000>;
+	qcom,board-id = <0x00010008 0>;
+
+	aliases {
+		serial0 = &uart2;
+		hsuart0 = &uart5;
+	};
+
+	chosen {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		stdout-path = "serial0:115200n8";
+		bootargs = "earlycon=msm_geni_serial,0x888000 console=ttyMSM0,115200n8";
+
+		/*
+		 * Bootloader-initialized splash framebuffer from vendor
+		 * /reserved-memory/cont_splash_region (0xa0000000 + 35 MiB) and
+		 * Samsung AMS643YE01 1080x2400 panel geometry. Enable only once
+		 * bootloader pixel format/stride is confirmed on hardware.
+		 */
+		framebuffer0: framebuffer@a0000000 {
+			compatible = "simple-framebuffer";
+			reg = <0x0 0xa0000000 0x0 0x02300000>;
+			width = <1080>;
+			height = <2400>;
+			stride = <(1080 * 4)>;
+			format = "a8r8g8b8";
+			status = "disabled";
+		};
+	};
+
+	gpio-keys {
+		compatible = "gpio-keys";
+		label = "GPIO Buttons";
+
+		key-volume-up {
+			label = "Volume Up";
+			linux,code = <KEY_VOLUMEUP>;
+			gpios = <&pm8150l_gpios 5 GPIO_ACTIVE_LOW>;
+			debounce-interval = <15>;
+			wakeup-source;
+		};
+
+		key-volume-down {
+			label = "Volume Down";
+			linux,code = <KEY_VOLUMEDOWN>;
+			gpios = <&pm7250b_gpios 3 GPIO_ACTIVE_LOW>;
+			debounce-interval = <15>;
+			wakeup-source;
+		};
+	};
+
+	/*
+	 * Audio card topology placeholder matching vendor lito-mtp-snd-card:
+	 * WCD938x RX/TX SoundWire + NXP TFA98xx PA (i2c9 @0x34) + FSA4480
+	 * USB-C analog switch (i2c9 @0x43). Companion UCM2 profile:
+	 * mainline/ucm2/OPPO-CPH2145/. Kept disabled until ADSP firmware loads.
+	 */
+	sound {
+		compatible = "qcom,sm8250-sndcard";
+		model = "OPPO-CPH2145";
+		status = "disabled";
+	};
+
+	reserved-memory {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		/* Core firmware & secure regions matching merged vendor DTB */
+		hyp_mem: memory@80000000 {
+			reg = <0x0 0x80000000 0x0 0x600000>;
+			no-map;
+		};
+
+		xbl_aop_mem: memory@80700000 {
+			reg = <0x0 0x80700000 0x0 0x160000>;
+			no-map;
+		};
+
+		smem_mem: memory@80900000 {
+			reg = <0x0 0x80900000 0x0 0x200000>;
+			no-map;
+		};
+
+		removed_mem: memory@80b00000 {
+			reg = <0x0 0x80b00000 0x0 0x1300000>;
+			no-map;
+		};
+
+		qtee_apps_mem: memory@81e00000 {
+			reg = <0x0 0x81e00000 0x0 0x6800000>;
+			no-map;
+		};
+
+		adsp_mem: memory@89200000 {
+			reg = <0x0 0x89200000 0x0 0x2800000>;
+			no-map;
+		};
+
+		wlan_mem: memory@8ba00000 {
+			reg = <0x0 0x8ba00000 0x0 0x200000>;
+			no-map;
+		};
+
+		ipa_fw_mem: memory@8bc00000 {
+			reg = <0x0 0x8bc00000 0x0 0x10000>;
+			no-map;
+		};
+
+		ipa_gsi_mem: memory@8bc10000 {
+			reg = <0x0 0x8bc10000 0x0 0x5400>;
+			no-map;
+		};
+
+		gpu_mem: memory@8bc15400 {
+			reg = <0x0 0x8bc15400 0x0 0x2000>;
+			no-map;
+		};
+
+		mpss_mem: memory@8c000000 {
+			reg = <0x0 0x8c000000 0x0 0xf800000>;
+			no-map;
+		};
+
+		camera_mem: memory@9b800000 {
+			reg = <0x0 0x9b800000 0x0 0x500000>;
+			no-map;
+		};
+
+		npu_mem: memory@9bd00000 {
+			reg = <0x0 0x9bd00000 0x0 0x500000>;
+			no-map;
+		};
+
+		video_mem: memory@9c200000 {
+			reg = <0x0 0x9c200000 0x0 0x500000>;
+			no-map;
+		};
+
+		cvp_mem: memory@9c700000 {
+			reg = <0x0 0x9c700000 0x0 0x500000>;
+			no-map;
+		};
+
+		cdsp_mem: memory@9cc00000 {
+			reg = <0x0 0x9cc00000 0x0 0x1e00000>;
+			no-map;
+		};
+
+		cdsp_sec_mem: memory@9f400000 {
+			reg = <0x0 0x9f400000 0x0 0xc00000>;
+			no-map;
+		};
+
+		cont_splash_mem: memory@a0000000 {
+			reg = <0x0 0xa0000000 0x0 0x2300000>;
+			no-map;
+		};
+
+		ramoops@b7e00000 {
+			compatible = "ramoops";
+			reg = <0x0 0xb7e00000 0x0 0x400000>;
+			record-size = <0x40000>;
+			console-size = <0x40000>;
+			ftrace-size = <0x40000>;
+			pmsg-size = <0x200000>;
+			ecc-size = <0>;
+		};
+
+		kboot_uboot_logmem: memory@b8200000 {
+			reg = <0x0 0xb8200000 0x0 0x100000>;
+			no-map;
+		};
+	};
+};
+
+&apps_rsc {
+	regulators-0 {
+		compatible = "qcom,pm8150-rpmh-regulators";
+		qcom,pmic-id = "a";
+
+		vreg_s4a_1p8: smps4 {
+			regulator-min-microvolt = <1800000>;
+			regulator-max-microvolt = <1800000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l1a_0p75: ldo1 {
+			regulator-min-microvolt = <352000>;
+			regulator-max-microvolt = <952000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l10a_3p0: ldo10 {
+			regulator-min-microvolt = <3000000>;
+			regulator-max-microvolt = <3304000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l13a_3p1: ldo13 {
+			regulator-min-microvolt = <3008000>;
+			regulator-max-microvolt = <3304000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l14a_1p8: ldo14 {
+			regulator-min-microvolt = <1616000>;
+			regulator-max-microvolt = <1984000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l16a_3p0: ldo16 {
+			regulator-min-microvolt = <3000000>;
+			regulator-max-microvolt = <3304000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+	};
+
+	regulators-1 {
+		compatible = "qcom,pm8150l-rpmh-regulators";
+		qcom,pmic-id = "c";
+
+		vreg_l1c_1p8: ldo1 {
+			regulator-min-microvolt = <1800000>;
+			regulator-max-microvolt = <1896000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l2c_1p3: ldo2 {
+			regulator-min-microvolt = <1144000>;
+			regulator-max-microvolt = <1328000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l7c_2p85: ldo7 {
+			regulator-min-microvolt = <2704000>;
+			regulator-max-microvolt = <3304000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l9c_2p85: ldo9 {
+			regulator-min-microvolt = <2704000>;
+			regulator-max-microvolt = <3304000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l10c_3p3: ldo10 {
+			regulator-min-microvolt = <3000000>;
+			regulator-max-microvolt = <3312000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l11c_3p3: ldo11 {
+			regulator-min-microvolt = <3000000>;
+			regulator-max-microvolt = <3312000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+		};
+	};
+};
+
+/*
+ * Read-only PMIC SPMI ADC5 thermal & power safety telemetry channels.
+ * Channel IDs match compiled out/vendor/merged-kunlun-20251-v2-mtp-overlay.dtb.
+ */
+&pm8150_adc {
+	channel@4c {
+		reg = <0x4c>;
+		label = "xo_therm";
+	};
+
+	channel@4d {
+		reg = <0x4d>;
+		label = "pa_therm1";
+	};
+
+	channel@83 {
+		reg = <0x83>;
+		label = "vph_pwr";
+	};
+};
+
+&pm7250b_adc {
+	channel@7 {
+		reg = <0x07>;
+		label = "usb_in_i_uv";
+	};
+
+	channel@8 {
+		reg = <0x08>;
+		label = "usb_in_v_div_16";
+	};
+
+	channel@4a {
+		reg = <0x4a>;
+		label = "bat_therm";
+	};
+
+	channel@4b {
+		reg = <0x4b>;
+		label = "bat_id";
+	};
+
+	channel@4d {
+		reg = <0x4d>;
+		label = "charger_skin_therm";
+	};
+
+	channel@4f {
+		reg = <0x4f>;
+		label = "conn_therm";
+	};
+
+	channel@50 {
+		reg = <0x50>;
+		label = "usb_temp_l";
+	};
+
+	channel@84 {
+		reg = <0x84>;
+		label = "vbat_sns";
+	};
+};
+
+&pm8150l_adc {
+	channel@4d {
+		reg = <0x4d>;
+		label = "pa_therm2";
+	};
+
+	channel@4e {
+		reg = <0x4e>;
+		label = "msm_skin_therm";
+	};
+
+	channel@54 {
+		reg = <0x54>;
+		label = "board_temp";
+	};
+};
+
+/* PM7250B LDO vibrator (3.0V, overdrive disabled; kept disabled for bring-up) */
+&pm7250b_vib {
+	qcom,vib-ldo-volt-uv = <3000000>;
+	status = "disabled";
+};
+
+/* PM8150L dual-channel camera flash LED (thermal derate protected; disabled) */
+&pm8150l_flash {
+	status = "disabled";
+};
+
+&qupv3_id_0 {
+	status = "okay";
+};
+
+&qupv3_id_1 {
+	status = "okay";
+};
+
+/* Primary debug UART console (QUPv3_0 SE2, 0x888000) */
+&uart2 {
+	status = "okay";
+};
+
+/* WCN3990 Bluetooth HCI UART (QUPv3_0 SE5, 0x894000) */
+&uart5 {
+	status = "disabled";
+
+	bluetooth {
+		compatible = "qcom,wcn3990-bt";
+		vddio-supply = <&vreg_s4a_1p8>;
+		vddxo-supply = <&vreg_l14a_1p8>;
+		vddrf-supply = <&vreg_l2c_1p3>;
+		vddch0-supply = <&vreg_l10c_3p3>;
+		swctrl-gpios = <&tlmm 73 GPIO_ACTIVE_HIGH>;
+		max-speed = <3200000>;
+		status = "disabled";
+	};
+};
+
+/* QUPv3_0 SE0 (0x880000): NXP PN557 / PN544-compatible NFC */
+&i2c0 {
+	clock-frequency = <400000>;
+	status = "disabled";
+
+	nfc@28 {
+		compatible = "nxp,nxp-nci-i2c";
+		reg = <0x28>;
+		interrupt-parent = <&tlmm>;
+		interrupts = <34 IRQ_TYPE_EDGE_RISING>;
+		enable-gpios = <&tlmm 11 GPIO_ACTIVE_HIGH>;
+		firmware-gpios = <&tlmm 35 GPIO_ACTIVE_HIGH>;
+		status = "disabled";
+	};
+};
+
+/*
+ * QUPv3_0 SE1 (0x884000): PCB 22..54 fast-charging bus (MP2650 @0x5c,
+ * DA9313 @0x68). Intentionally disabled to preserve battery/thermal
+ * hardware safety gates until verified.
+ */
+&i2c1 {
+	clock-frequency = <400000>;
+	status = "disabled";
+};
+
+/*
+ * QUPv3_1 SE1 (0x984000): Touchscreen bus.
+ * Vendor overlay lists Goodix GT9886 (@0x5d), Focaltech (@0x38) and
+ * Synaptics S3706 (@0x20) candidates; confirm mounted IC on hardware.
+ */
+&i2c7 {
+	clock-frequency = <400000>;
+	status = "disabled";
+
+	touchscreen@5d {
+		compatible = "goodix,gt9886";
+		reg = <0x5d>;
+		interrupt-parent = <&tlmm>;
+		interrupts = <9 IRQ_TYPE_EDGE_FALLING>;
+		reset-gpios = <&tlmm 8 GPIO_ACTIVE_LOW>;
+		vddio-supply = <&vreg_l1c_1p8>;
+		avdd-supply = <&vreg_l13a_3p1>;
+		touchscreen-size-x = <1080>;
+		touchscreen-size-y = <2400>;
+		status = "disabled";
+	};
+};
+
+/*
+ * QUPv3_1 SE3 (0x98c000): PM8008 I2C sub-PMICs (@0x08/@0x09, supplies
+ * camera rails and panel VOUT L5), NXP TFA98xx smart PA (@0x34) and
+ * FSA4480 Type-C audio switch (@0x43).
+ */
+&i2c9 {
+	clock-frequency = <400000>;
+	status = "disabled";
+
+	pm8008_chip: pmic@8 {
+		compatible = "qcom,pm8008";
+		reg = <0x08>;
+		status = "disabled";
+	};
+
+	speaker_amp: amplifier@34 {
+		compatible = "nxp,tfa9897";
+		reg = <0x34>;
+		vdd-supply = <&vreg_s4a_1p8>;
+		reset-gpios = <&tlmm 58 GPIO_ACTIVE_HIGH>;
+		status = "disabled";
+	};
+
+	typec_mux: audio-switch@43 {
+		compatible = "fcs,fsa4480";
+		reg = <0x43>;
+		status = "disabled";
+	};
+};
+
+/*
+ * QUPv3_1 SE5 (0x994000): BQ27541 fuel gauge (@0x55) + SuperVOOC MCU
+ * (RK826 @0x0a, SY6610 @0x06). Keep disabled until thermal/charging safety
+ * is validated.
+ */
+&i2c11 {
+	clock-frequency = <400000>;
+	status = "disabled";
+
+	fuel_gauge: battery@55 {
+		compatible = "ti,bq27541";
+		reg = <0x55>;
+		status = "disabled";
+	};
+};
+
+/* UFS storage controller (soc/1d84000.ufshc, read-only bring-up target) */
+&ufs_mem_hc {
+	vcc-supply = <&vreg_l7c_2p85>;
+	vcc-max-microamp = <800000>;
+	vccq2-supply = <&vreg_s4a_1p8>;
+	vccq2-max-microamp = <800000>;
+	status = "okay";
+};
+
+/* Primary USB Type-C DWC3 controller (0xa600000, peripheral bring-up) */
+&usb_1 {
+	status = "okay";
+};
+
+&usb_1_dwc3 {
+	dr_mode = "peripheral";
+};
+
+/*
+ * Subsystem remoteprocs, LPASS audio macros, Adreno 620 GPU, Venus codec,
+ * CCI camera controllers, and WCN3990 Wi-Fi.
+ * Firmware names and reserved-memory regions match the compiled vendor DTB;
+ * nodes remain disabled until signed vendor firmware blobs are extracted
+ * from an authorized unit and tested on unlocked hardware.
+ */
+&remoteproc_adsp {
+	memory-region = <&adsp_mem>;
+	firmware-name = "qcom/sm7250/adsp.mdt";
+	status = "disabled";
+};
+
+&rxmacro {
+	status = "disabled";
+};
+
+&txmacro {
+	status = "disabled";
+};
+
+&remoteproc_cdsp {
+	memory-region = <&cdsp_mem>;
+	firmware-name = "qcom/sm7250/cdsp.mdt";
+	status = "disabled";
+};
+
+&remoteproc_mpss {
+	memory-region = <&mpss_mem>;
+	firmware-name = "qcom/sm7250/modem.mdt";
+	status = "disabled";
+};
+
+&gpu {
+	status = "disabled";
+
+	zap-shader {
+		memory-region = <&gpu_mem>;
+		firmware-name = "qcom/sm7250/a620_zap.mbn";
+	};
+};
+
+&venus {
+	memory-region = <&video_mem>;
+	firmware-name = "qcom/sm7250/venus.mbn";
+	status = "disabled";
+};
+
+&cci0 {
+	status = "disabled";
+};
+
+&cci1 {
+	status = "disabled";
+};
+
+&wifi {
+	memory-region = <&wlan_mem>;
+	vdd-0.8-cx-mx-supply = <&vreg_l1a_0p75>;
+	vdd-1.8-xo-supply = <&vreg_l14a_1p8>;
+	vdd-1.3-rfa-supply = <&vreg_l2c_1p3>;
+	vdd-3.3-ch0-supply = <&vreg_l10c_3p3>;
+	vdd-3.3-ch1-supply = <&vreg_l11c_3p3>;
+	status = "disabled";
+};
+
+/*
+ * Display subsystem: Samsung AMS643YE01 6.43" 1080x2400 60/90Hz AMOLED
+ * 4-lane DSI command-mode panel (68mm x 152mm, hfp=8, hbp=8, hpw=24,
+ * vfp=8, vbp=6, vpw=4). Companion driver: mainline/drivers/panel-samsung-ams643ye01.c.
+ * Kept disabled until PM8150L AMOLED LAB/IBB and PM8008 L5 (vout) sequencing
+ * are validated on unlocked hardware.
+ */
+&mdss_dsi0 {
+	status = "disabled";
+
+	panel@0 {
+		compatible = "samsung,ams643ye01";
+		reg = <0>;
+		vdd-supply = <&vreg_l16a_3p0>;
+		vddio-supply = <&vreg_l1c_1p8>;
+		reset-gpios = <&pm8150l_gpios 3 GPIO_ACTIVE_LOW>;
+		te-gpios = <&tlmm 10 GPIO_ACTIVE_HIGH>;
+		width-mm = <68>;
+		height-mm = <152>;
+		status = "disabled";
+
+		port {
+			panel_in: endpoint {
+				remote-endpoint = <&mdss_dsi0_out>;
+			};
+		};
+	};
+};
+
+&mdss_dsi0_out {
+	remote-endpoint = <&panel_in>;
+	data-lanes = <0 1 2 3>;
+};

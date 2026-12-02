@@ -1,0 +1,175 @@
+[H[J[1;1H[H[J[1;1H  Booting `Debian GNU/Linux'
+
+Loading Linux 6.1.0-56-cloud-amd64 ...
+Loading initial ramdisk ...
+[    0.000000] Linux version 6.1.0-56-cloud-amd64 (debian-kernel@lists.debian.org) (gcc-12 (Debian 12.2.0-14+deb12u1) 12.2.0, GNU ld (GNU Binutils for Debian) 2.40) #1 SMP PREEMPT_DYNAMIC Debian 6.1.192-2 (2026-11-16)
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-6.1.0-56-cloud-amd64 root=PARTUUID=26673c27-3ea4-419d-b4be-b0207f2fdc39 ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x00000000bffdcfff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000bffdd000-0x00000000bfffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x00000001bfffffff] usable
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] printk: bootconsole [earlyser0] enabled
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.8 present.
+[    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[    0.000000] Hypervisor detected: Microsoft Hyper-V
+[    0.000000] Hyper-V: privilege flags low 0xe7f, high 0x8000, hints 0x62c, misc 0x40e4134
+[    0.000000] Hyper-V: Host Build 10.0.26100.10068-10-0
+[    0.000000] Hyper-V: Nested features: 0x4a0000
+[    0.000000] Hyper-V: LAPIC Timer Frequency: 0xc3500
+[    0.000000] Hyper-V: Using hypercall for remote TLB flush
+[    0.000000] clocksource: hyperv_clocksource_tsc_page: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[    0.000004] tsc: Marking TSC unstable due to running on Hyper-V
+[    0.001581] tsc: Detected 4292.008 MHz processor
+[    0.003798] last_pfn = 0x1c0000 max_arch_pfn = 0x400000000
+[    0.005480] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+Memory KASLR using RDRAND RDTSC...
+[    0.008216] last_pfn = 0xbffdd max_arch_pfn = 0x400000000
+[    0.009634] Using GB pages for direct mapping
+[    0.011115] RAMDISK: [mem 0x3641b000-0x37204fff]
+[    0.012808] ACPI: Early table checksum verification disabled
+[    0.014481] ACPI: RSDP 0x00000000000F52B0 000014 (v00 BOCHS )
+[    0.016085] ACPI: RSDT 0x00000000BFFE25BF 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.018615] ACPI: FACP 0x00000000BFFE243B 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.020974] ACPI: DSDT 0x00000000BFFE0040 0023FB (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.024069] ACPI: FACS 0x00000000BFFE0000 000040
+[    0.025287] ACPI: APIC 0x00000000BFFE24AF 0000B0 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.027501] ACPI: HPET 0x00000000BFFE255F 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.029920] ACPI: WAET 0x00000000BFFE2597 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.032650] ACPI: Reserving FACP table memory at [mem 0xbffe243b-0xbffe24ae]
+[    0.035086] ACPI: Reserving DSDT table memory at [mem 0xbffe0040-0xbffe243a]
+[    0.037804] ACPI: Reserving FACS table memory at [mem 0xbffe0000-0xbffe003f]
+[    0.039755] ACPI: Reserving APIC table memory at [mem 0xbffe24af-0xbffe255e]
+[    0.041669] ACPI: Reserving HPET table memory at [mem 0xbffe255f-0xbffe2596]
+[    0.043530] ACPI: Reserving WAET table memory at [mem 0xbffe2597-0xbffe25be]
+[    0.046007] No NUMA configuration found
+[    0.047148] Faking a node at [mem 0x0000000000000000-0x00000001bfffffff]
+[    0.048926] NODE_DATA(0) allocated [mem 0x1bffd3000-0x1bfffdfff]
+[    0.051595] Zone ranges:
+[    0.052274]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.054492]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[    0.056488]   Normal   [mem 0x0000000100000000-0x00000001bfffffff]
+[    0.058644]   Device   empty
+[    0.059410] Movable zone start for each node
+[    0.060575] Early memory node ranges
+[    0.061629]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.063491]   node   0: [mem 0x0000000000100000-0x00000000bffdcfff]
+[    0.065132]   node   0: [mem 0x0000000100000000-0x00000001bfffffff]
+[    0.066760] Initmem setup node 0 [mem 0x0000000000001000-0x00000001bfffffff]
+[    0.069036] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.069932] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.257664] On node 0, zone Normal: 35 pages in unavailable ranges
+[    0.261021] ACPI: PM-Timer IO Port: 0x608
+[    0.264869] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.267078] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.269675] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.272209] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.274807] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.277484] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.280200] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.282584] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.285303] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.287209] smpboot: Allowing 8 CPUs, 0 hotplug CPUs
+[    0.289278] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.292037] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[    0.294387] PM: hibernation: Registered nosave memory: [mem 0xbffdd000-0xffffffff]
+[    0.297354] [mem 0xc0000000-0xfffbffff] available for PCI devices
+[    0.299545] Booting paravirtualized kernel on Hyper-V
+[    0.301404] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.309760] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:8 nr_cpu_ids:8 nr_node_ids:1
+[    0.322307] percpu: Embedded 61 pages/cpu s212992 r8192 d28672 u262144
+[    0.324653] Hyper-V: PV spinlocks enabled
+[    0.326001] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.328713] Fallback order for Node 0: 0 
+[    0.328720] Built 1 zonelists, mobility grouping on.  Total pages: 1547997
+[    0.332140] Policy zone: Normal
+[    0.332959] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.1.0-56-cloud-amd64 root=PARTUUID=26673c27-3ea4-419d-b4be-b0207f2fdc39 ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0
+[    0.338610] random: crng init done
+[    0.372650] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.392304] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[    0.395208] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.397707] software IO TLB: area num 8.
+[    0.601350] Memory: 3154564K/6290924K available (14343K kernel code, 2327K rwdata, 8348K rodata, 2612K init, 5436K bss, 234992K reserved, 0K cma-reserved)
+[    0.606929] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+Poking KASLR using RDRAND RDTSC...
+[    0.610702] ftrace: allocating 37697 entries in 148 pages
+[    0.623963] ftrace: allocated 148 pages with 3 groups
+[    0.627317] Dynamic Preempt: voluntary
+[    0.628563] rcu: Preemptible hierarchical RCU implementation.
+[    0.630076] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=8.
+[    0.631900] 	Trampoline variant of Tasks RCU enabled.
+[    0.633194] 	Rude variant of Tasks RCU enabled.
+[    0.634423] 	Tracing variant of Tasks RCU enabled.
+[    0.636005] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.638392] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=8
+[    0.648350] NR_IRQS: 524544, nr_irqs: 488, preallocated irqs: 16
+[    0.650592] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.691877] Console: colour VGA+ 80x25
+[    0.837738] printk: console [tty0] enabled
+[    0.840344] printk: console [ttyS0] enabled
+[    0.840344] printk: console [ttyS0] enabled
+[    0.843771] printk: bootconsole [earlyser0] disabled
+[    0.843771] printk: bootconsole [earlyser0] disabled
+[    0.853030] ACPI: Core revision 20220331
+[    0.857302] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.864525] APIC: Switch to symmetric I/O mode setup
+[    0.871939] x2apic enabled
+[    0.874909] Switched APIC routing to physical x2apic.
+[    0.882423] Hyper-V: Using IPI hypercalls
+[    0.885647] Hyper-V: Using enlightened APIC (x2apic mode)
+[    0.894147] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.902969] Calibrating delay loop (skipped), value calculated using timer frequency.. 8584.01 BogoMIPS (lpj=17168032)
+[    0.911810] AMD Zen1 FPDSS bug detected, enabling mitigation.
+[    0.915067] AMD Zen1 DIV0 bug detected. Disable SMT for full protection.
+[    0.920951] Last level iTLB entries: 4KB 512, 2MB 512, 4MB 256
+[    0.924257] Last level dTLB entries: 4KB 3072, 2MB 3072, 4MB 1536, 1GB 0
+[    0.928483] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.933231] Spectre V2 : Mitigation: Retpolines
+[    0.936304] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+[    0.942964] active return thunk: retbleed_return_thunk
+[    0.946942] RETBleed: Mitigation: untrained return thunk
+[    0.950968] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+[    0.957038] Speculative Return Stack Overflow: IBPB-extending microcode not applied!
+[    0.962971] Speculative Return Stack Overflow: WARNING: See https://kernel.org/doc/html/latest/admin-guide/hw-vuln/srso.html for mitigation options.
+[    0.962977] active return thunk: srso_return_thunk
+[    0.971916] Speculative Return Stack Overflow: Mitigation: safe RET, no microcode
+[    0.975033] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.980538] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.984603] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.988114] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.992483] x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'compacted' format.
+[    1.019293] Freeing SMP alternatives memory: 36K
+[    1.022393] pid_max: default: 32768 minimum: 301
+[    1.024215] LSM: Security Framework initializing
+[    1.028216] landlock: Up and running.
+[    1.031973] Yama: disabled by default; enable with sysctl kernel.yama.*
+[    1.035179] AppArmor: AppArmor initialized
+[    1.037302] TOMOYO Linux initialized
+[    1.039804] LSM support for eBPF active
+[    1.042319] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.047514] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.053342] smpboot: CPU0: AMD EPYC Processor (family: 0x17, model: 0x1, stepping: 0x2)
+[    1.056001] cblist_init_generic: Setting adjustable number of callback queues.
+[    1.060577] cblist_init_generic: Setting shift to 3 and lim to 1 rcu_task_cpu_ids=8.
+[    1.064965] cblist_init_generic: Setting adjustable number of callback queues.
+[    1.068413] cblist_init_generic: Setting shift to 3 and lim to 1 rcu_task_cpu_ids=8.
+[    1.071141] cblist_init_generic: Setting adjustable number of callback queues.
+[    1.074971] cblist_init_generic: Setting shift to 3 and lim to 1 rcu_task_cpu_ids=8.
+[    1.078692] Performance Events: AMD PMU driver.
+[    1.080024] ... version:                0
+[    1.082971] ... bit width:              48
+[    1.085752] ... generic registers:      4
+[    1.087964] ... value mask:             0000ffffffffffff
+[    1.090617] ... max period:             00007fffffffffff
+[    1.092282] ... fixed-purpose events:   0
+[    1.094704] ... event mask:             000000000000000f
+[    1.096285] signal: max sigframe size: 1520
+[    1.100348] rcu: Hierarchical SRCU implementation.
+[    1.102632] rcu: 	Max phase no-delay instances is 1000.
+[    1.107106] smp: Bringing up secondary CPUs ...
+[    1.111331] x86: Booting SMP configuration:

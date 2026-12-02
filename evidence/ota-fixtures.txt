@@ -1,0 +1,4 @@
+PASS signed fixture
+PASS changed payload
+PASS untrusted signer
+PASS unsigned ZIP

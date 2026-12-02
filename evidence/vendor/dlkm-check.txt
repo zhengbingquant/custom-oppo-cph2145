@@ -1,0 +1,497 @@
+filename:       /home/builder/cph2145/dlkm-out/ko/adsp_loader_dlkm.ko
+description:    ADSP Loader module
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           adsp_loader_dlkm
+depends:        apr_dlkm
+alias:          of:N*T*Cqcom,adsp-loader
+alias:          of:N*T*Cqcom,adsp-loaderC*
+f32e3a086ddf1075c361ba971d2dabbd1c9c7ee6d80c875620b99201e4ec643d  /home/builder/cph2145/dlkm-out/ko/adsp_loader_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/ak4376_dlkm.ko
+description:    ASoC ak4376 codec driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           ak4376_dlkm
+depends:        
+alias:          i2c:ak4376
+alias:          of:N*T*Cakm,ak4376
+alias:          of:N*T*Cakm,ak4376C*
+8e73c118cafcb3f4eb096315acd0c6e296801d744b1723550d773bc036774d64  /home/builder/cph2145/dlkm-out/ko/ak4376_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/apr_dlkm.ko
+description:    APR DRIVER
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           apr_dlkm
+depends:        q6_notifier_dlkm,snd_event_dlkm
+alias:          of:N*T*Cqcom,msm-audio-apr
+alias:          of:N*T*Cqcom,msm-audio-aprC*
+96b79b26bdb36aac73cdb0558e167b1ae8d45472f491d2a70b03ad8ff6797e26  /home/builder/cph2145/dlkm-out/ko/apr_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/audio_extend_dlkm.ko
+description:    ASoC Oplus Audio Driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           audio_extend_dlkm
+depends:        
+alias:          of:N*T*Coplus,asoc-audio
+alias:          of:N*T*Coplus,asoc-audioC*
+0fe4f9530ff5d28dbe6a1a6b29bd13435405065f122672492f6c73d1615f3315  /home/builder/cph2145/dlkm-out/ko/audio_extend_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/bolero_cdc_dlkm.ko
+description:    Bolero driver
+license:        GPL v2
+description:    Bolero clock resource manager driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           bolero_cdc_dlkm
+depends:        snd_event_dlkm,q6_dlkm
+alias:          of:N*T*Cqcom,bolero-clk-rsc-mngr
+alias:          of:N*T*Cqcom,bolero-clk-rsc-mngrC*
+alias:          of:N*T*Cqcom,bolero-codec
+alias:          of:N*T*Cqcom,bolero-codecC*
+a9766d02d3c8e951af2b27bd1cf765273203bd41bf464782e3870efc48f4df43  /home/builder/cph2145/dlkm-out/ko/bolero_cdc_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/hdmi_dlkm.ko
+description:    MSM External Display Audio CODEC Driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           hdmi_dlkm
+depends:        
+alias:          of:N*T*Cqcom,msm-ext-disp-audio-codec-rx
+alias:          of:N*T*Cqcom,msm-ext-disp-audio-codec-rxC*
+343f037635be3b9c1c8cb5c9f9484f1ff648990a3475e7c9ae0b3053f1385c71  /home/builder/cph2145/dlkm-out/ko/hdmi_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/machine_dlkm.ko
+description:    ALSA SoC msm
+license:        GPL v2
+alias:          platform:kona-asoc-snd
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           machine_dlkm
+depends:        q6_dlkm,wcd937x_dlkm,bolero_cdc_dlkm,wcd938x_dlkm,wsa_macro_dlkm,wcd_core_dlkm,wsa883x_dlkm,snd_event_dlkm,wsa881x_dlkm,sia81xx_dlkm
+alias:          of:N*T*Cqcom,kona-asoc-snd
+alias:          of:N*T*Cqcom,kona-asoc-sndC*
+alias:          of:N*T*Cqcom,kona-asoc-snd-stub
+alias:          of:N*T*Cqcom,kona-asoc-snd-stubC*
+6a1f9e6fe516c9e622dc1dac61e997a42d404dc4a7941d00a00a45eb2e51327e  /home/builder/cph2145/dlkm-out/ko/machine_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/mbhc_dlkm.ko
+description:    wcd MBHC v2 module
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           mbhc_dlkm
+depends:        
+4c56014c3e5f0aa140658d860920736922287c3a624f54836f89c8df1e035e3c  /home/builder/cph2145/dlkm-out/ko/mbhc_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/native_dlkm.ko
+license:        GPL v2
+description:    Native Encoder/Decoder module
+description:    Audio hardware accelerated effects driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           native_dlkm
+depends:        q6_dlkm,platform_dlkm
+c551368dad5dc6655771aa0169610fcdd586864053f19d3f1d1864b5e8fb1e26  /home/builder/cph2145/dlkm-out/ko/native_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/pinctrl_lpi_dlkm.ko
+description:    QTI LPI GPIO pin control driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           pinctrl_lpi_dlkm
+depends:        q6_dlkm,q6_notifier_dlkm,snd_event_dlkm
+alias:          of:N*T*Cqcom,lpi-pinctrl
+alias:          of:N*T*Cqcom,lpi-pinctrlC*
+4d5639b173a6e10dd216a37c3c334b31b32a1319786f6054ead6260381955b2f  /home/builder/cph2145/dlkm-out/ko/pinctrl_lpi_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/platform_dlkm.ko
+description:    Compress Offload platform driver
+license:        GPL v2
+description:    MSM Frontend DAI driver
+license:        GPL v2
+description:    MSM DSP HDMI DAI driver
+license:        GPL v2
+description:    MSM DSP DAI driver
+license:        GPL v2
+description:    MSM Stub DSP DAI driver
+license:        GPL v2
+description:    LSM client platform driver
+license:        GPL v2
+description:    AFE PCM module platform driver
+license:        GPL v2
+description:    DTMF platform driver
+license:        GPL v2
+description:    Hostless platform driver
+license:        GPL v2
+description:    PCM module platform driver
+license:        GPL v2
+description:    PCM loopback platform driver
+license:        GPL v2
+description:    PCM NOIRQ module platform driver
+license:        GPL v2
+description:    PCM module platform driver
+license:        GPL v2
+description:    MSM routing platform driver
+license:        GPL v2
+description:    Voice PCM module platform driver
+license:        GPL v2
+description:    PCM module platform driver
+license:        GPL v2
+description:    Transcode loopback platform driver
+license:        GPL v2
+description:    Audio Platform driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           platform_dlkm
+depends:        q6_dlkm,apr_dlkm
+alias:          of:N*T*Cqcom,msm-compress-dsp
+alias:          of:N*T*Cqcom,msm-compress-dspC*
+alias:          of:N*T*Cqcom,msm-transcode-loopback
+alias:          of:N*T*Cqcom,msm-transcode-loopbackC*
+alias:          of:N*T*Cqcom,msm-dai-stub
+alias:          of:N*T*Cqcom,msm-dai-stubC*
+alias:          of:N*T*Cqcom,msm-dai-q6-hdmi
+alias:          of:N*T*Cqcom,msm-dai-q6-hdmiC*
+alias:          of:N*T*Cqcom,msm-voip-dsp
+alias:          of:N*T*Cqcom,msm-voip-dspC*
+alias:          of:N*T*Cqcom,msm-pcm-dsp-noirq
+alias:          of:N*T*Cqcom,msm-pcm-dsp-noirqC*
+alias:          of:N*T*Cqcom,msm-dai-q6
+alias:          of:N*T*Cqcom,msm-dai-q6C*
+alias:          of:N*T*Cqcom,msm-pcm-routing
+alias:          of:N*T*Cqcom,msm-pcm-routingC*
+alias:          of:N*T*Cqcom,msm-dai-q6-mi2s
+alias:          of:N*T*Cqcom,msm-dai-q6-mi2sC*
+alias:          of:N*T*Cqcom,msm-pcm-dsp
+alias:          of:N*T*Cqcom,msm-pcm-dspC*
+alias:          of:N*T*Cqcom,msm-dai-q6-meta-mi2s
+alias:          of:N*T*Cqcom,msm-dai-q6-meta-mi2sC*
+alias:          of:N*T*Cqcom,msm-lsm-client
+alias:          of:N*T*Cqcom,msm-lsm-clientC*
+alias:          of:N*T*Cqcom,msm-dai-cdc-dma
+alias:          of:N*T*Cqcom,msm-dai-cdc-dmaC*
+alias:          of:N*T*Cqcom,msm-pcm-dtmf
+alias:          of:N*T*Cqcom,msm-pcm-dtmfC*
+alias:          of:N*T*Cqcom,msm-dai-cdc-dma-dev
+alias:          of:N*T*Cqcom,msm-dai-cdc-dma-devC*
+alias:          of:N*T*Cqcom,msm-dai-q6-tdm
+alias:          of:N*T*Cqcom,msm-dai-q6-tdmC*
+alias:          of:N*T*Cqcom,msm-dai-q6-spdif
+alias:          of:N*T*Cqcom,msm-dai-q6-spdifC*
+alias:          of:N*T*Cqcom,msm-dai-mi2s
+alias:          of:N*T*Cqcom,msm-dai-mi2sC*
+alias:          of:N*T*Cqcom,msm-dai-q6-dev
+alias:          of:N*T*Cqcom,msm-dai-q6-devC*
+alias:          of:N*T*Cqcom,msm-dai-tdm
+alias:          of:N*T*Cqcom,msm-dai-tdmC*
+alias:          of:N*T*Cqcom,msm-pcm-voice
+alias:          of:N*T*Cqcom,msm-pcm-voiceC*
+alias:          of:N*T*Cqcom,msm-pcm-afe
+alias:          of:N*T*Cqcom,msm-pcm-afeC*
+alias:          of:N*T*Cqcom,msm-dai-stub-dev
+alias:          of:N*T*Cqcom,msm-dai-stub-devC*
+alias:          of:N*T*Cqcom,msm-voice-host-pcm
+alias:          of:N*T*Cqcom,msm-voice-host-pcmC*
+1704bd3bcc80e773a10866302a2cfda59db01c7183a6045bf1129dbd99549894  /home/builder/cph2145/dlkm-out/ko/platform_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/q6_dlkm.ko
+description:    SoC QDSP6v2 Audio Calibration driver
+license:        GPL v2
+description:    ADSP core driver
+license:        GPL v2
+description:    SoC QDSP6v2 Real-Time Audio Calibration driver
+license:        GPL v2
+description:    MSM Audio ION module
+license:        GPL v2
+description:    avtimer driver
+license:        GPL v2
+description:    Q6 module
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           q6_dlkm
+depends:        apr_dlkm,snd_event_dlkm
+alias:          of:N*T*Cqcom,msm-audio-ion
+alias:          of:N*T*Cqcom,msm-audio-ionC*
+238ec9a45f29b63761f9088ba6797be8be2e810968cb1ddfc8275394e32d6ef5  /home/builder/cph2145/dlkm-out/ko/q6_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/q6_notifier_dlkm.ko
+description:    Audio notifier driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           q6_notifier_dlkm
+depends:        q6_pdr_dlkm
+d67769265830c1644b5dcbc740a092d59e6a92b2ddad0dbd10fa653666df630e  /home/builder/cph2145/dlkm-out/ko/q6_notifier_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/q6_pdr_dlkm.ko
+description:    PDR framework driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           q6_pdr_dlkm
+depends:        
+c5f78e7e7b9f154b023314a1c8e74e0126fd0c2d646853e33ca886f5ef4428df  /home/builder/cph2145/dlkm-out/ko/q6_pdr_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/qca_cld3_wlan.ko
+license:        Dual BSD/GPL
+author:         Qualcomm Atheros, Inc.
+description:    WLAN HOST DEVICE DRIVER
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           qca_cld3_wlan
+depends:        
+parm:           qdf_log_flush_timer_period:uint
+parm:           qdf_log_dump_at_kernel_enable:bool
+parm:           prealloc_disabled:byte
+parm:           country_code:charp
+parm:           enable_11d:int
+parm:           enable_dfs_chan_scan:int
+eff0874f1517c8b020e3c0f183fd7a4ad5f27fd0323cd70e1dec6ab8ea8354dc  /home/builder/cph2145/dlkm-out/ko/qca_cld3_wlan.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/rmnet_perf.ko
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           rmnet_perf
+depends:        
+parm:           rmnet_perf_udp_opt_flush_reason_cnt:udp_opt performance statistics (array of ulong)
+parm:           rmnet_perf_udp_opt_flush_limit:Max flush limiit for udp_opt (uint)
+parm:           rmnet_perf_tcp_opt_pkt_seq:incoming pkt seq (ulong)
+parm:           rmnet_perf_tcp_opt_fn_seq:flow node seq (ulong)
+parm:           rmnet_perf_tcp_opt_post_ip_count:Number of packets of MTU size, post-tcp_opt (ulong)
+parm:           rmnet_perf_tcp_opt_flush_reason_cnt:tcp_opt performance statistics (array of ulong)
+parm:           rmnet_perf_tcp_opt_flush_limit:Max flush limiit for tcp_opt (uint)
+parm:           rmnet_perf_opt_oom_drops:Number of packets dropped because we couldn't allocate SKBs (ulong)
+parm:           rmnet_perf_opt_flush_reason_cnt:opt performance statistics (array of ulong)
+parm:           rmnet_perf_opt_skb_recycle_off:Num skbs max held (ulong)
+parm:           rmnet_perf_ingress_deag:If true, rmnet_perf will handle QMAP deaggregation (bool)
+parm:           rmnet_perf_qmap_size_mismatch:Number of mismatches b/w QMAP and IP lengths (ulong)
+parm:           rmnet_perf_frag_flush:Number of packet fragments flushed to stack (ulong)
+parm:           rmnet_perf_flush_shs:rmnet_perf_flush_shs (ulong)
+parm:           packet_dropper_time:packet_dropper_time (ulong)
+parm:           enable_packet_dropper:enable_packet_dropper (ulong)
+parm:           rmnet_perf_core_chain_count:Number of chained SKBs we process (array of ulong)
+parm:           rmnet_perf_core_flush_reason_cnt:Reasons for flushing statistics (array of ulong)
+parm:           rmnet_perf_core_pkt_size:rmnet perf coalescing size statistics (array of ulong)
+parm:           rmnet_perf_core_post_ip_count:Number of ip packets leaving rmnet (ulong)
+parm:           rmnet_perf_core_pre_ip_count:Number of ip packets from physical device (ulong)
+parm:           rmnet_perf_core_non_ip_count:Number of non-ip packets entering rmnet_perf (ulong)
+parm:           rmnet_perf_core_bm_flush_on:turn on bm flushing (ulong)
+parm:           rmnet_perf_core_num_skbs_max:Num skbs max held from HW (ulong)
+parm:           rmnet_perf_core_skb_recycle_iterations:Skb recycle statistics (array of ulong)
+parm:           temp_debug:temp_debug (uint)
+34adc179f727a17e117556af6b816caf9eceabff5c057bf7fead5df4d887819a  /home/builder/cph2145/dlkm-out/ko/rmnet_perf.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/rmnet_shs.ko
+license:        GPL v2
+license:        GPL v2
+license:        GPL v2
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           rmnet_shs
+depends:        
+parm:           rmnet_shs_freq_enable:Enable/disable freq boost feature (uint)
+parm:           rmnet_shs_flow_gold_balance:SHS Suggest Gold Balance (array of ullong)
+parm:           rmnet_shs_flow_gold_to_silver:SHS Suggest Gold to Silver (array of ullong)
+parm:           rmnet_shs_flow_silver_to_gold:SHS Suggest Silver to Gold (array of ullong)
+parm:           rmnet_shs_flow_rx_pps:SHS stamp pkt enq rate per flow (array of ullong)
+parm:           rmnet_shs_flow_rx_bps:SHS stamp enq rate per flow (array of ullong)
+parm:           rmnet_shs_flow_rx_pkts:SHS stamp total pkts per flow (array of ullong)
+parm:           rmnet_shs_flow_rx_bytes:SHS stamp bytes per flow (array of ullong)
+parm:           rmnet_shs_flow_cpu_recommended:SHS stamp flow proc CPU (array of int)
+parm:           rmnet_shs_flow_cpu:SHS stamp flow processing CPU (array of int)
+parm:           rmnet_shs_flow_inactive_tsec:SHS stamp inactive flow time (array of ullong)
+parm:           rmnet_shs_flow_proto:SHS stamp hash transport protocol (array of ulong)
+parm:           rmnet_shs_flow_hash:SHS stamp hash flow (array of ulong)
+parm:           rmnet_shs_cpu_qhead_total:SHS nw stack queue processed total (array of ullong)
+parm:           rmnet_shs_cpu_qhead_diff:SHS nw stack queue processed diff (array of ullong)
+parm:           rmnet_shs_cpu_rx_pps:SHS stamp pkt enq rate per CPU (array of ullong)
+parm:           rmnet_shs_cpu_rx_bps:SHS stamp enq rate per CPU (array of ullong)
+parm:           rmnet_shs_cpu_rx_pkts:SHS stamp total pkts per CPU (array of ullong)
+parm:           rmnet_shs_cpu_rx_bytes:SHS stamp bytes per CPU (array of ullong)
+parm:           rmnet_shs_cpu_rx_filter_flows:Num filtered flows per core (array of uint)
+parm:           rmnet_shs_cpu_rx_flows:Num flows processed per core (array of uint)
+parm:           rmnet_shs_cpu_rx_min_pps_thresh:Min pkts core can handle (array of ullong)
+parm:           rmnet_shs_cpu_rx_max_pps_thresh:Max pkts core can handle (array of ullong)
+parm:           rmnet_shs_wq_tuning:moving average weightage (uint)
+parm:           rmnet_shs_max_flow_inactivity_sec:Max flow inactive time before clean up (ulong)
+parm:           rmnet_shs_wq_interval_ms:Interval between wq runs (ms) (uint)
+parm:           rmnet_shs_cpu_prio_dur:Priority ignore duration (wq intervals) (uint)
+parm:           rmnet_shs_cpu_max_coresum:Max coresum seen of each core (array of uint)
+parm:           rmnet_shs_cpu_ooo_count:OOO count for each cpu (array of uint)
+parm:           rmnet_shs_cpu_max_qdiff:Max queue length seen of each core (array of uint)
+parm:           rmnet_shs_switch_cores:Switch core upon hitting threshold (uint)
+parm:           rmnet_shs_timeout:Option to configure fall back duration (uint)
+parm:           rmnet_shs_inst_rate_max_pkts:Max pkts in a instant burst interval before prioritizing (uint)
+parm:           rmnet_shs_backlog_max_pkts:Max pkts in backlog prioritizing (uint)
+parm:           rmnet_shs_fall_back_timer:Option to enable fall back limit for parking (uint)
+parm:           rmnet_shs_inst_rate_switch:Configurable option to enable rx rate cpu switching (uint)
+parm:           rmnet_shs_inst_rate_interval:Max interval we sample for instant burst prioritizing (uint)
+parm:           rmnet_shs_max_core_wait:Max wait module will wait during move to perf core in ms (uint)
+parm:           rmnet_shs_pkts_store_limit:Maximum pkts module will park (uint)
+parm:           rmnet_shs_wq_fb_limit:Final fb timer (uint)
+parm:           rmnet_shs_out_count:SKb out count (uint)
+parm:           rmnet_shs_in_count:SKb in count (uint)
+parm:           rmnet_shs_byte_store_limit:Maximum byte module will park (uint)
+parm:           rmnet_shs_flush_reason:rmnet shs skb flush trigger type (array of ulong)
+parm:           rmnet_shs_switch_reason:rmnet shs skb core swtich type (array of ulong)
+parm:           rmnet_oom_pkt_limit:Max rmnet pre-backlog (uint)
+parm:           rmnet_shs_crit_err:rmnet shs crtical error type (array of ulong)
+parm:           rmnet_shs_stats_enabled:Enable Disable stats collection (uint)
+parm:           rmnet_shs_debug:rmnet_shs_debug (uint)
+6610cb06259b07e7d4799dfdc9eb4feba30320b473eb825d73f0545ea3bf8112  /home/builder/cph2145/dlkm-out/ko/rmnet_shs.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/rx_macro_dlkm.ko
+description:    RX macro driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           rx_macro_dlkm
+depends:        bolero_cdc_dlkm,wcd_core_dlkm,swr_ctrl_dlkm
+d28ccd707d5fe65199ff0dc93ddb1cd91870c874208632737e0937b9dd6d0d0d  /home/builder/cph2145/dlkm-out/ko/rx_macro_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/sia81xx_dlkm.ko
+author:         yun shi <yun.shi@si-in.com>
+description:    SI-IN SIA81xx ASoC driver
+license:        GPL
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           sia81xx_dlkm
+depends:        apr_dlkm,q6_dlkm
+alias:          of:N*T*Csi,sia81xx
+alias:          of:N*T*Csi,sia81xxC*
+alias:          of:N*T*Csi,sia8101
+alias:          of:N*T*Csi,sia8101C*
+alias:          of:N*T*Csi,sia8108
+alias:          of:N*T*Csi,sia8108C*
+alias:          of:N*T*Csi,sia8109
+alias:          of:N*T*Csi,sia8109C*
+73a6968642d60accf9cd242a51dbe53a02e8c49fb0aa959baf86bc03009a7762  /home/builder/cph2145/dlkm-out/ko/sia81xx_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/snd_event_dlkm.ko
+license:        GPL v2
+description:    SND event module
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           snd_event_dlkm
+depends:        
+3def2582878d40a87b92f67d4f6f21c91245317fa9663a1c7f896cd47ce6a393  /home/builder/cph2145/dlkm-out/ko/snd_event_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/stub_dlkm.ko
+description:    Generic MSM CODEC driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           stub_dlkm
+depends:        
+2924878331006da9c55bdaed9f37edc99e77ee6607e7471e806c680c88924303  /home/builder/cph2145/dlkm-out/ko/stub_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/swr_ctrl_dlkm.ko
+license:        GPL v2
+description:    SoundWire Master Controller
+alias:          platform:swr-mstr
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           swr_ctrl_dlkm
+depends:        q6_dlkm,swr_dlkm
+parm:           auto_suspend_timer:timer for auto suspend (int)
+6bf870eba4f45a13ee36d960cde085654b3ad9c76f7983c11059b9167905376d  /home/builder/cph2145/dlkm-out/ko/swr_ctrl_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/swr_dlkm.ko
+license:        GPL v2
+license:        GPL v2
+description:    Soundwire module
+alias:          platform:soundwire
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           swr_dlkm
+depends:        
+8b195e73c1a681ca2e8589c9c3ef969d63757ff082f55d6d0594cffa27032fdd  /home/builder/cph2145/dlkm-out/ko/swr_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/tfa98xx-v6_dlkm.ko
+description:    ASoC TFA98XX driver
+license:        GPL
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           tfa98xx_v6_dlkm
+depends:        q6_dlkm
+alias:          i2c:tfa98xx
+parm:           pcm_no_constraint:do not use constraints for PCM parameters
+ (int)
+parm:           pcm_sample_format:PCM sample format: 0=S16_LE, 1=S24_LE, 2=S32_LE
+ (int)
+parm:           no_reset:do not use the reset line; for debugging via user
+ (int)
+parm:           no_start:do not start the work queue; for debugging via user
+ (int)
+parm:           dflt_prof_name:charp
+parm:           trace_level:TFA98xx debug trace level (0=off, bits:1=verbose,2=regdmesg,3=regftrace,4=timing). (int)
+parm:           fw_name:TFA98xx DSP firmware (container file) name. (charp)
+516cd509bafb5d3f24d417e67ae12daf18ada2b9bcc89352337a8907c2d48a34  /home/builder/cph2145/dlkm-out/ko/tfa98xx-v6_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/tx_macro_dlkm.ko
+description:    TX macro driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           tx_macro_dlkm
+depends:        bolero_cdc_dlkm,wcd_core_dlkm,swr_ctrl_dlkm
+parm:           tx_unmute_delay:delay to unmute the tx path (int)
+50e039fd917c9574b967f890fd142f4651b3c3efbccda8d0beda7c3642145f25  /home/builder/cph2145/dlkm-out/ko/tx_macro_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/usf_dlkm.ko
+description:    Ultrasound framework driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           usf_dlkm
+depends:        apr_dlkm,q6_dlkm
+alias:          input:b*v*p*e*-e*1,*3,*k*14A,*r*a*0,*1,*m*l*s*f*w*
+alias:          input:b*v*p*e*-e*1,*3,*k*14A,*r*a*35,*36,*m*l*s*f*w*
+742b3f4d4ed36067e892e9b6dd302e471369acdb99544ba6f21405b7e197bc46  /home/builder/cph2145/dlkm-out/ko/usf_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/va_macro_dlkm.ko
+description:    VA macro driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           va_macro_dlkm
+depends:        bolero_cdc_dlkm,wcd_core_dlkm,swr_ctrl_dlkm,q6_dlkm
+parm:           va_tx_unmute_delay:delay to unmute the tx path (int)
+33570b2f21238d49775683abae2a9fd81b27432a49bc196eea27bb13202f4d13  /home/builder/cph2145/dlkm-out/ko/va_macro_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd937x_dlkm.ko
+description:    WCD937X Codec driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd937x_dlkm
+depends:        swr_dlkm,wcd_core_dlkm,mbhc_dlkm,wcd9xxx_dlkm
+e40eb1c5fbee1de123d757d95d3a23df4995abb807ce4fc542d8f3776025a8e7  /home/builder/cph2145/dlkm-out/ko/wcd937x_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd937x_slave_dlkm.ko
+description:    WCD937X Swr Slave driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd937x_slave_dlkm
+depends:        swr_dlkm
+ee03933562deca68bb098946eb2cada024ed89c78645a4482032c5eeeff3d907  /home/builder/cph2145/dlkm-out/ko/wcd937x_slave_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd938x_dlkm.ko
+description:    WCD938X Codec driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd938x_dlkm
+depends:        swr_dlkm,wcd_core_dlkm,mbhc_dlkm,wcd9xxx_dlkm
+01eac6f03143ea921edce6a0c7765179185811b2826640607a326a7639482307  /home/builder/cph2145/dlkm-out/ko/wcd938x_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd938x_slave_dlkm.ko
+description:    WCD938X Swr Slave driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd938x_slave_dlkm
+depends:        swr_dlkm
+d5f018366aef3800d8167d9fbe8c787eb8bd0497d49a15efb7a7ca4d0981e22f  /home/builder/cph2145/dlkm-out/ko/wcd938x_slave_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd9xxx_dlkm.ko
+description:    WCD Class-H Driver
+license:        GPL v2
+description:    WCD9XXX CODEC soc init driver
+license:        GPL v2
+description:    WCD DSP manager driver
+license:        GPL v2
+description:    Audio Ref Up Clock module platform driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd9xxx_dlkm
+depends:        q6_dlkm
+alias:          of:N*T*Cqcom,audio-ref-clk
+alias:          of:N*T*Cqcom,audio-ref-clkC*
+alias:          of:N*T*Cqcom,wcd-dsp-mgr
+alias:          of:N*T*Cqcom,wcd-dsp-mgrC*
+ce1dfaefa10ca6476b157f290eee328485f9bebf41fc7f245a321eaec4252a85  /home/builder/cph2145/dlkm-out/ko/wcd9xxx_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wcd_core_dlkm.ko
+description:    WCD9XXX CODEC core init driver
+license:        GPL v2
+description:    MSM CODEC pin control platform driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wcd_core_dlkm
+depends:        
+41cea42e69a42a3aa33d29d1181434f320347b9d77cf73cd10eca77ff1831d40  /home/builder/cph2145/dlkm-out/ko/wcd_core_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wsa881x_dlkm.ko
+description:    WSA881x Codec driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wsa881x_dlkm
+depends:        swr_dlkm,wcd_core_dlkm
+parm:           wsa881x_ocp_poll_timer_sec:timer for ocp ctl polling (int)
+fcc8c5cbc50e970708bd58e7adabbc9a2e455450701e45120a4e49876fdcda16  /home/builder/cph2145/dlkm-out/ko/wsa881x_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wsa883x_dlkm.ko
+description:    WSA883x codec driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wsa883x_dlkm
+depends:        wcd_core_dlkm,swr_dlkm
+6315f007cc69c7d0d0d2a75d1cbae684d0b1db967321f9715275bbed9033dd70  /home/builder/cph2145/dlkm-out/ko/wsa883x_dlkm.ko
+filename:       /home/builder/cph2145/dlkm-out/ko/wsa_macro_dlkm.ko
+description:    WSA macro driver
+license:        GPL v2
+vermagic:       4.19.157-perf SMP preempt mod_unload modversions aarch64
+name:           wsa_macro_dlkm
+depends:        bolero_cdc_dlkm,wcd_core_dlkm,swr_ctrl_dlkm
+10212ab19fea9811d721c00a1f3475c14b5ebb06327da840b75ef9e03f8e2da0  /home/builder/cph2145/dlkm-out/ko/wsa_macro_dlkm.ko

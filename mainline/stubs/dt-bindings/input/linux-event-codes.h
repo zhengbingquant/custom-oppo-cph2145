@@ -1,0 +1,6 @@
+/* SPDX-License-Identifier: GPL-2.0 */
+#ifndef _DT_BINDINGS_INPUT_LINUX_EVENT_CODES_H
+#define _DT_BINDINGS_INPUT_LINUX_EVENT_CODES_H
+#define KEY_VOLUMEDOWN 114
+#define KEY_VOLUMEUP 115
+#endif

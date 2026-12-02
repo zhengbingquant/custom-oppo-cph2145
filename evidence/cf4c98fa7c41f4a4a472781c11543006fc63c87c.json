@@ -1,0 +1,35 @@
+﻿{
+    "sha":  "cf4c98fa7c41f4a4a472781c11543006fc63c87c",
+    "node_id":  "C_kwDOIiP-GtoAKGNmNGM5OGZhN2M0MWY0YTRhNDcyNzgxYzExNTQzMDA2ZmM2M2M4N2M",
+    "url":  "https://api.github.com/repos/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/git/commits/cf4c98fa7c41f4a4a472781c11543006fc63c87c",
+    "html_url":  "https://github.com/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/commit/cf4c98fa7c41f4a4a472781c11543006fc63c87c",
+    "author":  {
+                   "name":  "pswbuild",
+                   "email":  "pswbuild@oppo.com",
+                   "date":  "2026-06-11T14:53:13Z"
+               },
+    "committer":  {
+                      "name":  "pswbuild",
+                      "email":  "pswbuild@oppo.com",
+                      "date":  "2026-06-11T14:53:13Z"
+                  },
+    "tree":  {
+                 "sha":  "551eaff2ba30e11147cf345b4ce7733f76540ebf",
+                 "url":  "https://api.github.com/repos/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/git/trees/551eaff2ba30e11147cf345b4ce7733f76540ebf"
+             },
+    "message":  "Synchronize code for OPPO CPH2145_13.1.0.631(EX01)\nBased on QCOM release TAG:\nkernel/build:r_sm8250_08.24.3_20200825\nkernel/devicetree-4.19:AU_LINUX_ANDROID_LA.UM.9.12.R1.11.00.00.597.135.01_AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.141.00_r00028.1\nplatform/vendor/opensource/audio-kernel:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/opensource/camera-kernel:r_sm8250_08.24.3_20200825\nplatform/vendor/opensource/display-drivers:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/opensource/video-driver:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-opensource/data-kernel:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-opensource/wlan/fw-api:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-opensource/wlan/qcacld-3.0:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-opensource/wlan/utils/sigma-dut:AU_LINUX_ANDROID_LA.UM.9.12.1.R1.11.00.00.893.009\nplatform/vendor/qcom-proprietary/camera-devicetree:AU_LINUX_ANDROID_LA.UM.9.12.R1.11.00.00.597.135.01_AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.141.00_r00028.1\nplatform/vendor/qcom-proprietary/display-devicetree:AU_LINUX_ANDROID_LA.UM.9.12.R1.11.00.00.597.135.01_AU_LINUX_ANDROID_LA.QSSI.11.0.R1.11.00.00.668.141.00_r00028.1",
+    "parents":  [
+                    {
+                        "sha":  "7ed929cd5d94d8c8b2496a24afca5d2c53bf68d3",
+                        "url":  "https://api.github.com/repos/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/git/commits/7ed929cd5d94d8c8b2496a24afca5d2c53bf68d3",
+                        "html_url":  "https://github.com/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/commit/7ed929cd5d94d8c8b2496a24afca5d2c53bf68d3"
+                    }
+                ],
+    "verification":  {
+                         "verified":  false,
+                         "reason":  "unsigned",
+                         "signature":  null,
+                         "payload":  null,
+                         "verified_at":  null
+                     }
+}

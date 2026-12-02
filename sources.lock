@@ -1,0 +1,11 @@
+# group | cache filename | SHA-256 | supplier URL
+vendor|android11-binutils.tar.gz|1b31ac4fbba82467479c766e825b5eeac11294abad46160a62dfc705799bc981|https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/+archive/606f80986096476912e04e5c2913685a8f2c3b65/bin.tar.gz
+vendor|pycdlib-1.14.0-py2.py3-none-any.whl|a905827335f0066af3fd416c5cf9b1f29dffaf4d0914b714555213d1809f38d4|https://files.pythonhosted.org/packages/0c/dd/95557c0e3bad0e8ba10c0f17d9deffb139b106eda528a744e544799cbbfb/pycdlib-1.14.0-py2.py3-none-any.whl
+guest|linux-virt-6.12.119-r0.apk|fd99135b2f9a75edfa1947a3eb51c41f1b3d5674d98404a764fdafdd7796dcab|https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/linux-virt-6.12.119-r0.apk
+guest|busybox-static-1.37.0-r20.apk|ee469aee2958feffd7f64dd96655704025ff60af614f77a1d7323dc237c34da2|https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/busybox-static-1.37.0-r20.apk
+guest|ziglang-0.14.1-py3-none-win_amd64.whl|e4f7e089a44d5ce34181853a90cdb8456e63c6640f5d44b844a117055326c375|https://files.pythonhosted.org/packages/9d/53/b15661c6f4442c0e1ec1223c17f7a47e5cc108cb171bbdadbc675479582d/ziglang-0.14.1-py3-none-win_amd64.whl
+guest|qemu-w64-setup-20260811.exe|f98a8aeb5f7faea9765b6dee28316c266cd179d80354a2fed8e50176f9a2e59f|https://qemu.weilnetz.de/w64/qemu-w64-setup-20260811.exe
+guest|7z2606-x64.msi|6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f|https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi
+vendor|kernel-oppo.tar.gz|7ce21f6ac02887aedbeba68c3b9852199c0dd0ab3ca2d4035991a6a7b968021c|https://codeload.github.com/oppo-source/android_kernel_oppo_sm7250/tar.gz/e3c564af48f3dfb178a1d4ccf6e4f260fd9f2f3a
+vendor|vendor-oppo.tar.gz|85e7140da6a91d8c2fa944106d0c148d91eefc7dfb86846d9145d92ce20e6de2|https://codeload.github.com/oppo-source/android_kernel_modules_and_devicetree_oppo_sm7250/tar.gz/cf4c98fa7c41f4a4a472781c11543006fc63c87c
+vendor|debian-builder.qcow2|b94ebc662796cbd4fd1f5053ce63b59ebc56e034f8f550689713c0cae493310e|https://cloud.debian.org/images/cloud/bookworm/20261117-2665/debian-12-genericcloud-amd64-20261117-2665.qcow2

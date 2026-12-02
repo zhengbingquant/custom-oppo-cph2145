@@ -1,0 +1,7 @@
+PASS: deterministic ARM64 OS 0.3 rebuild verified across two fresh Zig cache dirs
+118b795733396bc5f27b1f95896694ee61349591010760a200afe8973c228b55  out/Image
+7091f187926ae2791f612f15fd83072030a37de61b7364f0d0652f560cb096e4  out/initramfs.cpio.gz
+3707ad55dad5d295a49cf40e511ed0a490ab2248184c1d743e6669b2d6897b8a  out/init
+87deb5ba731fb5c5eb253656c19b0b16ddc3a21cc0ec941bdfa05c3317e1fe5e  out/sysdiag
+63e9fd5d02ad33a910bcb29e83cdffea309d4e5cca8896d52f1fb66cc75db0f8  out/cphctl
+31e006f17c54e1f9c20ce435b218bc8eb2051997599905dba827fef952d84d66  out/fbui

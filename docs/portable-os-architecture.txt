@@ -1,0 +1,82 @@
+CPH2145 Portable Linux 0.3 | OS architecture and hardware transition | 25 November 2026
+
+Overview
+  CPH2145 Portable Linux is an immutable-base, deterministic AArch64 Linux
+  userspace and initramfs developed and verified offline on QEMU virt-11.1,
+  designed to transition directly onto SM7250 (OPPO Reno5 5G / Find X3 Lite
+  5G, CPH2145) once an authorized bootloader unlock and restore path exist.
+
+Core design principles
+  1. Immutable base + writable /state overlayfs
+     - Base initramfs (out/initramfs.cpio.gz) contains only pinned,
+       reproducible artifacts: four static AArch64 C binaries built with
+       Zig 0.14.1/musl (-Wall -Wextra -Werror -Wl,--build-id=none), BusyBox
+       1.37.0-r20 (102 verified applets), and 30 RSA-verified Linux 6.12.119
+       kernel modules from cache/linux-virt-6.12.119-r0.apk.
+     - With --persistent, PID 1 mounts the ext4 disk at /state and layers
+       writable overlayfs mounts onto /etc and /opt using upper/work trees
+       under /state/overlay/{etc,opt}/. Base image updates leave user
+       configuration and packages intact, and cphctl snapshot provides
+       instant /etc tarball snapshots and rollback under /state/snapshots/.
+  2. Unified system-level control and customisation (/bin/cphctl)
+     - cphctl info: OS version, kernel, DT model, overlayfs & graphics state.
+     - cphctl cpu [governor <name>]: CPU topology and cpufreq governor control.
+     - cphctl thermal: /sys/class/thermal/thermal_zone* readout.
+     - cphctl power: strictly READ-ONLY /sys/class/power_supply telemetry.
+     - cphctl display [brightness <val>]: DRM/fbdev/backlight inspection with
+       safe 0..max_brightness bounds checking.
+     - cphctl input: /dev/input/event* enumeration.
+     - cphctl config list|get|set|apply: persistent key=value settings in
+       /etc/cph2145.conf (hostname, motd, whitelisted sysctl.*, httpd.enable)
+       applied automatically during /etc/rc.boot.
+     - cphctl service list|status|start|stop|restart <name>: lightweight
+       non-shell process supervisor reading /etc/services.d/<name> (ships
+       syslogd, klogd, and loopback diagnostics httpd on 127.0.0.1:8080).
+     - cphctl snapshot list|create|restore <name>: atomic /etc backup and
+       recovery stored on /state/snapshots/.
+  3. Hardware-agnostic graphics & input (/bin/fbui)
+     - Direct Linux framebuffer (/dev/fb0) + evdev (/dev/input/event*) UI
+       with an embedded 5x7 bitmap font and automatic DPI scaling (2x at
+       540x1200 in QEMU portrait mode, 4x at 1080x2400 on CPH2145).
+     - Zero external GUI libraries; renders identically on QEMU virtio-gpu
+       (via drm_fbdev_emulation) and on real SM7250 simple-framebuffer
+       (0xa0000000) or native MSM DRM/fbdev.
+     - Supports --once (headless render + deterministic framebuffer CRC32
+       and non-zero pixel count for automated CI) and --watch (interactive
+       1 Hz dashboard with live keyboard/touch evdev readout).
+  4. Hardware-agnostic PID 1 boot (/init, guest/init.c)
+     - Console auto-detection: prefers /dev/ttyAMA0 (QEMU PL011), falls back
+       to /dev/ttyMSM0 (SM7250 GENI UART2 @ 0x888000), then /dev/console.
+     - Optional boot modes passed after `--`: persist, net, gui.
+     - Includes simpledrm.ko alongside virtio-gpu.ko so the same initramfs
+       supports both QEMU virtual graphics and bootloader simple-framebuffer.
+     - Clean shutdown sequence: SIGTERM -> 200 ms grace -> SIGKILL -> sync()
+       -> unmount /opt overlay -> unmount /etc overlay -> unmount /state ->
+       reboot(RB_POWER_OFF).
+
+Transition path from QEMU virt to physical CPH2145 hardware
+  1. Serial/ramoops bring-up: boot cph2145-dev-boot.img (or a mainline SM7250
+     Image + sm7250-oppo-cph2145.dtb) with console=ttyMSM0,115200n8; /init
+     automatically attaches to /dev/ttyMSM0 and exposes sysdiag + cphctl.
+  2. Read-only storage & USB gadget: probe ufshc@1d84000 read-only and bring
+     up dwc3 peripheral mode at 0xa600000 for host USB networking/console.
+  3. Early display: enable simple-framebuffer@a0000000 (1080x2400) and run
+     fbui --watch over simpledrm before enabling native DSI panel control.
+  4. Native display & touch: compile mainline/drivers/panel-samsung-ams643ye01.c
+     with upstream sm7250.dtsi + PM8150L LAB/IBB + PM8008 L5 supplies, then
+     validate Goodix GT9886 touch on i2c7 with cphctl input and fbui --watch.
+  5. Subsystems & power safety: keep i2c1/i2c11 accelerated charging disabled
+     and cphctl power read-only until battery temperature and current limits
+     are independently validated.
+
+Verified test evidence (QEMU virt-11.1, modern VirtIO 1.0)
+  - evidence/arm64-serial.log: ephemeral boot, sysdiag, cphctl, syslogd/klogd
+  - evidence/state-write.log & evidence/state-read.log: ext4 /state, writable
+    overlayfs on /etc & /opt, persistent hostname across cold boot, snapshot
+    create/list/restore rollback, clean overlay + ext4 unmount
+  - evidence/net-test.log: isolated virtio-net (restrict=on), DHCP 10.0.2.15,
+    gateway ping, cphctl service httpd on 127.0.0.1:8080 (/health, /status.json)
+  - evidence/gui-test.log: virtio-gpu 540x1200 32bpp (/dev/fb0, /dev/dri/card0),
+    QEMU Virtio Keyboard & Tablet (/dev/input/event0..1), fbui --once CRC32
+  - evidence/rebuild-sha256.txt: bit-for-bit deterministic rebuild across two
+    fresh Zig cache directories for all 6 guest outputs
